@@ -69,6 +69,10 @@ def classify(n: Notice, cfg: dict) -> Notice:
         n.tier = 3
     elif tier1_cities.intersection(n.cities):
         n.tier = 1
+    elif has_youth_word and not n.cities and in_province:
+        # 'OO시 외 14개 지역'처럼 제목에 지역이 없는 경기 청년 공고는 수원 포함 가능성이 있어 즉시 알림
+        n.tier = 1
+        tags.append("지역 여러 곳")
     elif nationwide and cfg.get("nationwide_youth_is_tier1", True):
         n.tier = 1
         tags.append("전국")
