@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T01:42+09:00",
+ "updated_at": "2026-12-12T01:45+09:00",
  "tiers": {
   "1": "즉시",
   "2": "요약",
@@ -17,19 +17,19 @@
  "health": {
   "LH": {
    "fail_streak": 0,
-   "last_ok": "2026-12-12T01:42+09:00",
+   "last_ok": "2026-12-12T01:45+09:00",
    "last_count": 217,
    "last_error": null
   },
   "마이홈": {
    "fail_streak": 0,
-   "last_ok": "2026-12-12T01:42+09:00",
+   "last_ok": "2026-12-12T01:45+09:00",
    "last_count": 57,
    "last_error": null
   },
   "GH": {
    "fail_streak": 0,
-   "last_ok": "2026-12-12T01:42+09:00",
+   "last_ok": "2026-12-12T01:45+09:00",
    "last_count": 32,
    "last_error": null
   },
@@ -37,48 +37,11 @@
    "fail_streak": 0,
    "last_error": null,
    "last_fail": "2026-12-12T01:23+09:00",
-   "last_ok": "2026-12-12T01:42+09:00",
+   "last_ok": "2026-12-12T01:45+09:00",
    "last_count": 51
   }
  },
  "notices": [
-  {
-   "source": "lh",
-   "source_id": "2015122300021154",
-   "title": "[경기북부] 2026년 3차 청년 매입임대주택 예비입주자 모집공고",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021154&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-   "agency": "LH",
-   "type": "매입임대",
-   "region": "경기도",
-   "status": "공고중",
-   "posted": "2026-12-10",
-   "apply_start": "2026-12-14",
-   "apply_end": "2026-12-16",
-   "extra": {
-    "upp_type": "주거복지",
-    "address": "",
-    "house_type": "다가구주택",
-    "deposit": 0,
-    "rent": 0
-   },
-   "tier": 1,
-   "cities": [],
-   "youth": true,
-   "tags": [
-    "청년",
-    "지역 여러 곳"
-   ],
-   "uid": "lh:2015122300021154",
-   "also": [
-    {
-     "uid": "myhome:21637",
-     "source": "myhome",
-     "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21637"
-    }
-   ],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
   {
    "source": "lh",
    "source_id": "2015122300021166",
@@ -1163,6 +1126,42 @@
      "uid": "myhome:21648",
      "source": "myhome",
      "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21648&houseSn=9"
+    }
+   ],
+   "stale": false,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "lh",
+   "source_id": "2015122300021154",
+   "title": "[경기북부] 2026년 3차 청년 매입임대주택 예비입주자 모집공고",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021154&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "agency": "LH",
+   "type": "매입임대",
+   "region": "경기도",
+   "status": "공고중",
+   "posted": "2026-12-10",
+   "apply_start": "2026-12-14",
+   "apply_end": "2026-12-16",
+   "extra": {
+    "upp_type": "주거복지",
+    "address": "",
+    "house_type": "다가구주택",
+    "deposit": 0,
+    "rent": 0
+   },
+   "tier": 2,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "청년"
+   ],
+   "uid": "lh:2015122300021154",
+   "also": [
+    {
+     "uid": "myhome:21637",
+     "source": "myhome",
+     "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21637"
     }
    ],
    "stale": false,
@@ -2273,7 +2272,9 @@
    "tier": 3,
    "cities": [],
    "youth": false,
-   "tags": [],
+   "tags": [
+    "청년 대상 아님"
+   ],
    "uid": "lh:2015122300021134",
    "also": [],
    "stale": false,
@@ -2297,7 +2298,9 @@
    "tier": 3,
    "cities": [],
    "youth": false,
-   "tags": [],
+   "tags": [
+    "청년 대상 아님"
+   ],
    "uid": "lh:2015122300021074",
    "also": [],
    "stale": false,
@@ -2321,7 +2324,9 @@
    "tier": 3,
    "cities": [],
    "youth": false,
-   "tags": [],
+   "tags": [
+    "청년 대상 아님"
+   ],
    "uid": "lh:2015122300021072",
    "also": [],
    "stale": false,
@@ -2345,7 +2350,9 @@
    "tier": 3,
    "cities": [],
    "youth": false,
-   "tags": [],
+   "tags": [
+    "청년 대상 아님"
+   ],
    "uid": "lh:2015122300021058",
    "also": [],
    "stale": false,
@@ -2371,7 +2378,9 @@
     "안산"
    ],
    "youth": false,
-   "tags": [],
+   "tags": [
+    "청년 대상 아님"
+   ],
    "uid": "lh:2015122300021068",
    "also": [],
    "stale": false,
@@ -2397,7 +2406,9 @@
     "수원"
    ],
    "youth": false,
-   "tags": [],
+   "tags": [
+    "청년 대상 아님"
+   ],
    "uid": "lh:2015122300021050",
    "also": [],
    "stale": false,
@@ -2423,7 +2434,9 @@
     "오산"
    ],
    "youth": false,
-   "tags": [],
+   "tags": [
+    "청년 대상 아님"
+   ],
    "uid": "lh:2015122300020896",
    "also": [],
    "stale": false,
@@ -2449,7 +2462,9 @@
     "하남"
    ],
    "youth": false,
-   "tags": [],
+   "tags": [
+    "청년 대상 아님"
+   ],
    "uid": "lh:2015122300020980",
    "also": [],
    "stale": false,
@@ -2475,7 +2490,9 @@
     "하남"
    ],
    "youth": false,
-   "tags": [],
+   "tags": [
+    "청년 대상 아님"
+   ],
    "uid": "lh:2015122300020979",
    "also": [],
    "stale": false,
@@ -2501,7 +2518,9 @@
     "하남"
    ],
    "youth": false,
-   "tags": [],
+   "tags": [
+    "청년 대상 아님"
+   ],
    "uid": "lh:2015122300020971",
    "also": [],
    "stale": false,
@@ -2527,7 +2546,9 @@
     "하남"
    ],
    "youth": false,
-   "tags": [],
+   "tags": [
+    "청년 대상 아님"
+   ],
    "uid": "lh:2015122300020970",
    "also": [],
    "stale": false,
