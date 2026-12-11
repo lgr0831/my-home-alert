@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T01:39+09:00",
+ "updated_at": "2026-12-12T01:42+09:00",
  "tiers": {
   "1": "즉시",
   "2": "요약",
@@ -17,19 +17,19 @@
  "health": {
   "LH": {
    "fail_streak": 0,
-   "last_ok": "2026-12-12T01:39+09:00",
+   "last_ok": "2026-12-12T01:42+09:00",
    "last_count": 217,
    "last_error": null
   },
   "마이홈": {
    "fail_streak": 0,
-   "last_ok": "2026-12-12T01:39+09:00",
+   "last_ok": "2026-12-12T01:42+09:00",
    "last_count": 57,
    "last_error": null
   },
   "GH": {
    "fail_streak": 0,
-   "last_ok": "2026-12-12T01:39+09:00",
+   "last_ok": "2026-12-12T01:42+09:00",
    "last_count": 32,
    "last_error": null
   },
@@ -37,7 +37,7 @@
    "fail_streak": 0,
    "last_error": null,
    "last_fail": "2026-12-12T01:23+09:00",
-   "last_ok": "2026-12-12T01:39+09:00",
+   "last_ok": "2026-12-12T01:42+09:00",
    "last_count": 51
   }
  },
@@ -74,6 +74,40 @@
      "uid": "myhome:21637",
      "source": "myhome",
      "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21637"
+    }
+   ],
+   "stale": false,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "lh",
+   "source_id": "2015122300021166",
+   "title": "[경기남부] 집주인 임대주택 예비입주자 모집공고",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021166&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=36&mi=1026",
+   "agency": "LH",
+   "type": "집주인임대",
+   "region": "경기도",
+   "status": "공고중",
+   "posted": "2026-12-04",
+   "apply_start": "2026-12-16",
+   "apply_end": "2026-12-22",
+   "extra": {
+    "upp_type": "주거복지",
+    "address": "",
+    "house_type": "다가구주택",
+    "deposit": 0,
+    "rent": 0
+   },
+   "tier": 1,
+   "cities": [],
+   "youth": true,
+   "tags": [],
+   "uid": "lh:2015122300021166",
+   "also": [
+    {
+     "uid": "myhome:21640",
+     "source": "myhome",
+     "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21640"
     }
    ],
    "stale": false,
@@ -259,6 +293,32 @@
    "youth": true,
    "tags": [],
    "uid": "lh:2015122300021108",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "lh",
+   "source_id": "0000061209",
+   "title": "NHF제13호 화성봉담2 그랑드비체5단지 가정어린이집 운영예정자 모집 공고",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061209&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=40&mi=1026",
+   "agency": "LH",
+   "type": "가정어린이집",
+   "region": "경기도",
+   "status": "접수마감",
+   "posted": "2026-11-17",
+   "apply_start": null,
+   "apply_end": "2026-12-03",
+   "extra": {
+    "upp_type": "임대주택"
+   },
+   "tier": 1,
+   "cities": [
+    "화성"
+   ],
+   "youth": true,
+   "tags": [],
+   "uid": "lh:0000061209",
    "also": [],
    "stale": false,
    "first_seen": "2026-12-12T01:23+09:00"
@@ -1147,6 +1207,32 @@
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
+   "source": "gh",
+   "source_id": "5c429cf3ab983694",
+   "title": "김포한강 호수마을이편한세상3단지 잔여세대 일반매각 공고",
+   "url": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do",
+   "agency": "GH",
+   "type": "공공임대",
+   "region": "김포시",
+   "status": "공고중",
+   "posted": "2026-12-07",
+   "apply_start": null,
+   "apply_end": "2026-12-15",
+   "extra": {
+    "list": "임대주택"
+   },
+   "tier": 2,
+   "cities": [
+    "김포"
+   ],
+   "youth": true,
+   "tags": [],
+   "uid": "gh:5c429cf3ab983694",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
    "source": "lh",
    "source_id": "2015122300021172",
    "title": "20261207_부천시 행복주택 예비입주자 모집공고",
@@ -1309,6 +1395,58 @@
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
+   "source": "lh",
+   "source_id": "0000061212",
+   "title": "파주운정A4BL(별하람3) 10년 공공임대주택리츠 예비입주자 모집(무순위)",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061212&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026",
+   "agency": "LH",
+   "type": "공공임대",
+   "region": "경기도",
+   "status": "접수마감",
+   "posted": "2026-11-16",
+   "apply_start": null,
+   "apply_end": "2026-11-26",
+   "extra": {
+    "upp_type": "임대주택"
+   },
+   "tier": 2,
+   "cities": [
+    "파주"
+   ],
+   "youth": true,
+   "tags": [],
+   "uid": "lh:0000061212",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "lh",
+   "source_id": "0000061210",
+   "title": "파주운정A20BL(산내2) 10년 공공임대주택리츠 예비입주자모집(무순위)",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061210&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026",
+   "agency": "LH",
+   "type": "공공임대",
+   "region": "경기도",
+   "status": "접수마감",
+   "posted": "2026-11-16",
+   "apply_start": null,
+   "apply_end": "2026-11-26",
+   "extra": {
+    "upp_type": "임대주택"
+   },
+   "tier": 2,
+   "cities": [
+    "파주"
+   ],
+   "youth": true,
+   "tags": [],
+   "uid": "lh:0000061210",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
    "source": "gh",
    "source_id": "4c6f975838a3f5a6",
    "title": "다산메트로3단지 국민임대주택 예비입주자 모집공고",
@@ -1407,6 +1545,60 @@
    "youth": true,
    "tags": [],
    "uid": "gh:6430a23c8cb2c99c",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "lh",
+   "source_id": "0000061206",
+   "title": "[정정공고]평택시.안성시 지역 10년 공공임대주택[리츠] 예비입주자 모집공고(2026.11.05)",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061206&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026",
+   "agency": "LH",
+   "type": "공공임대",
+   "region": "경기도",
+   "status": "접수마감",
+   "posted": "2026-11-06",
+   "apply_start": null,
+   "apply_end": "2026-11-16",
+   "extra": {
+    "upp_type": "임대주택"
+   },
+   "tier": 2,
+   "cities": [
+    "평택",
+    "안성"
+   ],
+   "youth": true,
+   "tags": [],
+   "uid": "lh:0000061206",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "lh",
+   "source_id": "0000061201",
+   "title": "평택시.안성시 지역 10년 공공임대주택[리츠] 예비입주자 모집공고(2026.11.05)",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061201&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026",
+   "agency": "LH",
+   "type": "공공임대",
+   "region": "경기도",
+   "status": "접수마감",
+   "posted": "2026-11-05",
+   "apply_start": null,
+   "apply_end": "2026-11-16",
+   "extra": {
+    "upp_type": "임대주택"
+   },
+   "tier": 2,
+   "cities": [
+    "평택",
+    "안성"
+   ],
+   "youth": true,
+   "tags": [],
+   "uid": "lh:0000061201",
    "also": [],
    "stale": false,
    "first_seen": "2026-12-12T01:23+09:00"
@@ -1538,6 +1730,32 @@
    "youth": true,
    "tags": [],
    "uid": "lh:2015122300020960",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "lh",
+   "source_id": "0000061190",
+   "title": "구리갈매 S1블록 10년공공임대주택 예비입주자 모집공고",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061190&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026",
+   "agency": "LH",
+   "type": "공공임대",
+   "region": "경기도",
+   "status": "접수마감",
+   "posted": "2026-10-22",
+   "apply_start": null,
+   "apply_end": "2026-11-04",
+   "extra": {
+    "upp_type": "임대주택"
+   },
+   "tier": 2,
+   "cities": [
+    "구리"
+   ],
+   "youth": true,
+   "tags": [],
+   "uid": "lh:0000061190",
    "also": [],
    "stale": false,
    "first_seen": "2026-12-12T01:23+09:00"
@@ -2038,66 +2256,6 @@
    "first_seen": "2026-12-12T01:32+09:00"
   },
   {
-   "source": "gh",
-   "source_id": "5c429cf3ab983694",
-   "title": "김포한강 호수마을이편한세상3단지 잔여세대 일반매각 공고",
-   "url": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do",
-   "agency": "GH",
-   "type": "공공임대",
-   "region": "김포시",
-   "status": "공고중",
-   "posted": "2026-12-07",
-   "apply_start": null,
-   "apply_end": "2026-12-15",
-   "extra": {
-    "list": "임대주택"
-   },
-   "tier": 3,
-   "cities": [
-    "김포"
-   ],
-   "youth": false,
-   "tags": [],
-   "uid": "gh:5c429cf3ab983694",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "lh",
-   "source_id": "2015122300021166",
-   "title": "[경기남부] 집주인 임대주택 예비입주자 모집공고",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021166&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=36&mi=1026",
-   "agency": "LH",
-   "type": "집주인임대",
-   "region": "경기도",
-   "status": "공고중",
-   "posted": "2026-12-04",
-   "apply_start": "2026-12-16",
-   "apply_end": "2026-12-22",
-   "extra": {
-    "upp_type": "주거복지",
-    "address": "",
-    "house_type": "다가구주택",
-    "deposit": 0,
-    "rent": 0
-   },
-   "tier": 3,
-   "cities": [],
-   "youth": false,
-   "tags": [],
-   "uid": "lh:2015122300021166",
-   "also": [
-    {
-     "uid": "myhome:21640",
-     "source": "myhome",
-     "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21640"
-    }
-   ],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
    "source": "lh",
    "source_id": "2015122300021134",
    "title": "[정정공고][경기북부] 2026년 3차 신혼·신생아 매입임대Ⅰ예비입주자 모집 공고",
@@ -2165,84 +2323,6 @@
    "youth": false,
    "tags": [],
    "uid": "lh:2015122300021072",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "lh",
-   "source_id": "0000061209",
-   "title": "NHF제13호 화성봉담2 그랑드비체5단지 가정어린이집 운영예정자 모집 공고",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061209&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=40&mi=1026",
-   "agency": "LH",
-   "type": "가정어린이집",
-   "region": "경기도",
-   "status": "접수마감",
-   "posted": "2026-11-17",
-   "apply_start": null,
-   "apply_end": "2026-12-03",
-   "extra": {
-    "upp_type": "임대주택"
-   },
-   "tier": 3,
-   "cities": [
-    "화성"
-   ],
-   "youth": false,
-   "tags": [],
-   "uid": "lh:0000061209",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "lh",
-   "source_id": "0000061212",
-   "title": "파주운정A4BL(별하람3) 10년 공공임대주택리츠 예비입주자 모집(무순위)",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061212&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026",
-   "agency": "LH",
-   "type": "공공임대",
-   "region": "경기도",
-   "status": "접수마감",
-   "posted": "2026-11-16",
-   "apply_start": null,
-   "apply_end": "2026-11-26",
-   "extra": {
-    "upp_type": "임대주택"
-   },
-   "tier": 3,
-   "cities": [
-    "파주"
-   ],
-   "youth": false,
-   "tags": [],
-   "uid": "lh:0000061212",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "lh",
-   "source_id": "0000061210",
-   "title": "파주운정A20BL(산내2) 10년 공공임대주택리츠 예비입주자모집(무순위)",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061210&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026",
-   "agency": "LH",
-   "type": "공공임대",
-   "region": "경기도",
-   "status": "접수마감",
-   "posted": "2026-11-16",
-   "apply_start": null,
-   "apply_end": "2026-11-26",
-   "extra": {
-    "upp_type": "임대주택"
-   },
-   "tier": 3,
-   "cities": [
-    "파주"
-   ],
-   "youth": false,
-   "tags": [],
-   "uid": "lh:0000061210",
    "also": [],
    "stale": false,
    "first_seen": "2026-12-12T01:23+09:00"
@@ -2319,60 +2399,6 @@
    "youth": false,
    "tags": [],
    "uid": "lh:2015122300021050",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "lh",
-   "source_id": "0000061206",
-   "title": "[정정공고]평택시.안성시 지역 10년 공공임대주택[리츠] 예비입주자 모집공고(2026.11.05)",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061206&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026",
-   "agency": "LH",
-   "type": "공공임대",
-   "region": "경기도",
-   "status": "접수마감",
-   "posted": "2026-11-06",
-   "apply_start": null,
-   "apply_end": "2026-11-16",
-   "extra": {
-    "upp_type": "임대주택"
-   },
-   "tier": 3,
-   "cities": [
-    "평택",
-    "안성"
-   ],
-   "youth": false,
-   "tags": [],
-   "uid": "lh:0000061206",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "lh",
-   "source_id": "0000061201",
-   "title": "평택시.안성시 지역 10년 공공임대주택[리츠] 예비입주자 모집공고(2026.11.05)",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061201&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026",
-   "agency": "LH",
-   "type": "공공임대",
-   "region": "경기도",
-   "status": "접수마감",
-   "posted": "2026-11-05",
-   "apply_start": null,
-   "apply_end": "2026-11-16",
-   "extra": {
-    "upp_type": "임대주택"
-   },
-   "tier": 3,
-   "cities": [
-    "평택",
-    "안성"
-   ],
-   "youth": false,
-   "tags": [],
-   "uid": "lh:0000061201",
    "also": [],
    "stale": false,
    "first_seen": "2026-12-12T01:23+09:00"
@@ -2503,32 +2529,6 @@
    "youth": false,
    "tags": [],
    "uid": "lh:2015122300020970",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "lh",
-   "source_id": "0000061190",
-   "title": "구리갈매 S1블록 10년공공임대주택 예비입주자 모집공고",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061190&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026",
-   "agency": "LH",
-   "type": "공공임대",
-   "region": "경기도",
-   "status": "접수마감",
-   "posted": "2026-10-22",
-   "apply_start": null,
-   "apply_end": "2026-11-04",
-   "extra": {
-    "upp_type": "임대주택"
-   },
-   "tier": 3,
-   "cities": [
-    "구리"
-   ],
-   "youth": false,
-   "tags": [],
-   "uid": "lh:0000061190",
    "also": [],
    "stale": false,
    "first_seen": "2026-12-12T01:23+09:00"
@@ -2793,7 +2793,7 @@
    },
    "tier": 4,
    "cities": [],
-   "youth": false,
+   "youth": true,
    "tags": [
     "관심지역 밖"
    ],
@@ -2946,7 +2946,7 @@
    },
    "tier": 4,
    "cities": [],
-   "youth": false,
+   "youth": true,
    "tags": [
     "관심지역 밖"
    ],
@@ -3578,7 +3578,7 @@
    },
    "tier": 4,
    "cities": [],
-   "youth": false,
+   "youth": true,
    "tags": [
     "관심지역 밖"
    ],
@@ -4057,7 +4057,7 @@
    },
    "tier": 4,
    "cities": [],
-   "youth": false,
+   "youth": true,
    "tags": [
     "관심지역 밖"
    ],
@@ -5254,7 +5254,7 @@
    },
    "tier": 4,
    "cities": [],
-   "youth": false,
+   "youth": true,
    "tags": [
     "관심지역 밖"
    ],
@@ -5618,7 +5618,7 @@
    },
    "tier": 4,
    "cities": [],
-   "youth": false,
+   "youth": true,
    "tags": [
     "관심지역 밖"
    ],
@@ -5670,7 +5670,7 @@
    },
    "tier": 4,
    "cities": [],
-   "youth": false,
+   "youth": true,
    "tags": [
     "관심지역 밖"
    ],
@@ -5826,7 +5826,7 @@
    },
    "tier": 4,
    "cities": [],
-   "youth": false,
+   "youth": true,
    "tags": [
     "관심지역 밖"
    ],
@@ -6045,7 +6045,7 @@
    },
    "tier": 4,
    "cities": [],
-   "youth": false,
+   "youth": true,
    "tags": [
     "관심지역 밖"
    ],
@@ -6305,7 +6305,7 @@
    },
    "tier": 4,
    "cities": [],
-   "youth": false,
+   "youth": true,
    "tags": [
     "관심지역 밖"
    ],
@@ -6513,7 +6513,7 @@
    },
    "tier": 4,
    "cities": [],
-   "youth": false,
+   "youth": true,
    "tags": [
     "관심지역 밖"
    ],
@@ -6696,7 +6696,7 @@
    },
    "tier": 4,
    "cities": [],
-   "youth": false,
+   "youth": true,
    "tags": [
     "관심지역 밖"
    ],
@@ -6852,7 +6852,7 @@
    },
    "tier": 4,
    "cities": [],
-   "youth": false,
+   "youth": true,
    "tags": [
     "관심지역 밖"
    ],
@@ -7399,7 +7399,7 @@
    },
    "tier": 4,
    "cities": [],
-   "youth": false,
+   "youth": true,
    "tags": [
     "관심지역 밖"
    ],
@@ -7503,7 +7503,7 @@
    },
    "tier": 4,
    "cities": [],
-   "youth": false,
+   "youth": true,
    "tags": [
     "임대 외"
    ],
@@ -7529,7 +7529,7 @@
    },
    "tier": 4,
    "cities": [],
-   "youth": false,
+   "youth": true,
    "tags": [
     "관심지역 밖"
    ],
