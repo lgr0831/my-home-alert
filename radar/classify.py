@@ -54,7 +54,8 @@ def classify(n: Notice, cfg: dict) -> Notice:
     has_youth_word = "청년" in title_type
     youth_type = any(k in title_type for k in cfg.get("youth_keywords", []))
     non_youth = any(k in title_type for k in cfg.get("non_youth_keywords", []))
-    n.youth = has_youth_word or (youth_type and not non_youth)
+    # 신혼·고령자 전용 등이 아니면 청년도 신청 가능한 것으로 봄 (놓치지 않는 쪽으로)
+    n.youth = has_youth_word or not non_youth
     if has_youth_word:
         tags.append("청년")
 
@@ -69,6 +70,8 @@ def classify(n: Notice, cfg: dict) -> Notice:
         n.tier = 3
     elif tier1_cities.intersection(n.cities):
         n.tier = 1
+    elif any(k in n.title for k in cfg.get("tier1_title_keywords", [])):
+        n.tier = 1  # 예: [경기남부] → LH 경기남부지역본부 관할(수원 포함)
     elif has_youth_word and not n.cities and in_province:
         # 'OO시 외 14개 지역'처럼 제목에 지역이 없는 경기 청년 공고는 수원 포함 가능성이 있어 즉시 알림
         n.tier = 1
