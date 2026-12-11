@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f3a34">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="공고레이더">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+<title>공고 레이더</title>
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <h1>공고 레이더</h1>
+    <p id="updated" class="muted">불러오는 중…</p>
+  </div>
+  <button id="openSettings" class="ghost" aria-label="설정">설정</button>
+</header>
+
+<section id="health" class="health" hidden></section>
+
+<nav class="filters" role="tablist">
+  <button data-f="1" class="chip on">즉시알림 지역 <b id="c1"></b></button>
+  <button data-f="2" class="chip">경기 <b id="c2"></b></button>
+  <button data-f="soon" class="chip">7일 내 일정 <b id="csoon"></b></button>
+  <button data-f="3" class="chip">참고 <b id="c3"></b></button>
+  <button data-f="all" class="chip">전체</button>
+</nav>
+<div class="tools">
+  <input id="q" type="search" placeholder="제목·지역 검색 (예: 행복주택, 용인)">
+  <label class="toggle"><input type="checkbox" id="showClosed"> 마감 포함</label>
+</div>
+
+<main id="list"></main>
+
+<dialog id="settings">
+  <form method="dialog" class="sheet">
+    <h2>내 조건 <span class="muted small">— 이 기기에만 저장돼요</span></h2>
+    <p class="muted small">공고마다 붙는 판정 카드에 쓰여요. 서버나 GitHub에는 올라가지 않습니다.</p>
+    <div class="grid">
+      <label>출생연도<input name="birthYear" type="number" inputmode="numeric" placeholder="2002"></label>
+      <label>생일 지났나요(올해)<select name="birthdayPassed"><option value="yes">지남</option><option value="no">안 지남</option></select></label>
+      <label>무주택<select name="homeless"><option value="yes">무주택</option><option value="no">주택 있음</option></select></label>
+      <label>가구원 수<input name="household" type="number" min="1" max="8" value="1"></label>
+      <label>본인 월소득(세전, 만원)<input name="income" type="number" inputmode="numeric" placeholder="예: 400"></label>
+      <label>총자산(만원, 선택)<input name="assets" type="number" inputmode="numeric" placeholder="예: 3000"></label>
+      <label>주민등록 시·군<input name="residence" placeholder="예: 대구, 수원"></label>
+      <label>직장 시·군<input name="work" placeholder="수원"></label>
+      <label>청약통장 가입 개월<input name="account" type="number" inputmode="numeric" placeholder="예: 24"></label>
+      <label>도시근로자 월평균소득 100%<br><span class="small muted">1인 가구 기준, 만원</span>
+        <input name="base1" type="number" step="0.1" value="381.3"></label>
+    </div>
+    <p class="small muted">기본값 381.3만 원은 2026년 적용 1인 가구 기준(LH 임대 가이드)입니다. 공고문에 적힌 금액이 다르면 바꿔 주세요.</p>
+
+    <h2>알림</h2>
+    <div id="pushBox" class="pushbox"></div>
+
+    <h2>지역 설정</h2>
+    <p class="small">즉시알림 지역: <b id="tierCities">config.yml 참고</b><br>
+      <a id="editConfig" target="_blank" rel="noopener">GitHub에서 config.yml 고치기</a></p>
+
+    <div class="actions">
+      <button value="save" class="primary">저장</button>
+    </div>
+  </form>
+</dialog>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

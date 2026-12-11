@@ -1,0 +1,6 @@
+requests>=2.31
+beautifulsoup4>=4.12
+html5lib>=1.1
+pyyaml>=6.0
+pywebpush>=2.0
+cryptography>=42

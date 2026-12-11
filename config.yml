@@ -1,0 +1,45 @@
+# youth-housing-radar 설정
+# 이 파일을 GitHub에서 바로 수정하면 다음 실행부터 반영됩니다.
+
+# 즉시 알림(1등급) 지역 — 공고 제목/주소에 이 시·군 이름이 있으면 1등급
+tier1_cities: [수원, 용인, 화성, 성남, 오산, 의왕]
+
+# 관심 광역 — 여기 속하지만 tier1_cities가 아닌 공고는 2등급(아침 요약)
+watch_provinces: [경기]
+
+# 지역이 '전국'인 청년 공고(예: LH 청년 전세임대)는 1등급으로 취급
+nationwide_youth_is_tier1: true
+
+# 청년이 신청할 수 있는 공고로 볼 키워드 (제목·유형에 포함되면 '청년 관련')
+youth_keywords: [청년, 행복주택, 매입임대, 전세임대, 통합공공임대, 국민임대, 든든전세, 기숙사, 공공지원민간임대, 공공지원 민간임대, 장기전세, 사회주택, 일반형]
+
+# 제목에 '청년'이 없고 아래 대상만 적혀 있으면 청년 신청 불가로 보고 3등급(웹에서만 표시)
+non_youth_keywords: [신혼, 신생아, 고령자, 다자녀, 영구임대, 주거급여, 수급자, 장애인, 소상공인, 기존거주자]
+
+# 임대가 아닌 공고(토지·상가·분양 등)는 제외
+exclude_keywords: [토지, 상가, 용지, 분양전환, 점포, 주차장, 사무실, 공장]
+exclude_types: [토지, 상가, 분양주택]
+
+# 아침 요약 발송 시각 (KST)
+digest_time: "06:30"
+
+# 수집 실패 알림: 같은 소스가 연속 N번 실패하면 알림
+fail_alert_threshold: 3
+
+# 웹 주소 (알림 클릭 시 이동). GitHub Pages 주소로 바꿔 주세요.
+site_url: "https://lgr0831.github.io/my-home-alert/"
+
+sources:
+  lh: true          # LH 분양임대공고문 API (data.go.kr)
+  myhome: true      # 마이홈포털 공공임대 모집공고 API (data.go.kr)
+  gh: true          # GH 청약센터 목록 크롤링
+  applyhome: true   # 청약홈 공공지원 민간임대 (data.go.kr / odcloud)
+
+gh:
+  # GH 청약센터 목록 페이지 (사이트 개편 시 여기만 고치면 됨)
+  list_urls:
+    - name: 임대주택
+      url: "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do"
+    - name: 매입임대
+      url: "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancRentHouseList.do"
+  pages: 2
