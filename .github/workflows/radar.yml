@@ -42,6 +42,8 @@ jobs:
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
           MAIL_TO: ${{ secrets.MAIL_TO }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
           RADAR_PROXY: ${{ secrets.RADAR_PROXY }}
         run: |
           CMD="${{ github.event.inputs.command || 'run' }}"
