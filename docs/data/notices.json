@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T01:23+09:00",
+ "updated_at": "2026-12-12T01:32+09:00",
  "tiers": {
   "1": "즉시",
   "2": "요약",
@@ -17,26 +17,28 @@
  "health": {
   "LH": {
    "fail_streak": 0,
-   "last_ok": "2026-12-12T01:22+09:00",
+   "last_ok": "2026-12-12T01:32+09:00",
    "last_count": 217,
    "last_error": null
   },
   "마이홈": {
    "fail_streak": 0,
-   "last_ok": "2026-12-12T01:22+09:00",
+   "last_ok": "2026-12-12T01:32+09:00",
    "last_count": 57,
    "last_error": null
   },
   "GH": {
    "fail_streak": 0,
-   "last_ok": "2026-12-12T01:23+09:00",
+   "last_ok": "2026-12-12T01:32+09:00",
    "last_count": 32,
    "last_error": null
   },
   "청약홈(민간임대)": {
-   "fail_streak": 1,
-   "last_error": "SourceError: 청약홈 API 권한 없음(HTTP 401) — 활용신청 확인",
-   "last_fail": "2026-12-12T01:23+09:00"
+   "fail_streak": 0,
+   "last_error": null,
+   "last_fail": "2026-12-12T01:23+09:00",
+   "last_ok": "2026-12-12T01:32+09:00",
+   "last_count": 51
   }
  },
  "notices": [
@@ -94,32 +96,6 @@
   },
   {
    "source": "lh",
-   "source_id": "2015122300021086",
-   "title": "[서울지역본부] 일반 매입임대주택 예비입주자 모집공고",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021086&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-   "agency": "LH",
-   "type": "매입임대",
-   "region": "전국",
-   "status": "공고중",
-   "posted": "2026-11-24",
-   "apply_start": null,
-   "apply_end": "2026-12-23",
-   "extra": {
-    "upp_type": "주거복지"
-   },
-   "tier": 1,
-   "cities": [],
-   "youth": true,
-   "tags": [
-    "전국"
-   ],
-   "uid": "lh:2015122300021086",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "lh",
    "source_id": "2015122300021130",
    "title": "수원시지역 호매실21단지, 고등2단지 행복주택 입주자격완화[선계약 후검증] 입주자 모집(2026.11.23)",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021130&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
@@ -143,6 +119,33 @@
    "also": [],
    "stale": false,
    "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "applyhome",
+   "source_id": "2026850057",
+   "title": "[공공지원민간임대] 의왕 백운밸리 리젠시빌 란트",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850057&pblancNo=2026850057&houseSecd=03",
+   "agency": "주식회사 리젠시빌주택",
+   "type": "공공지원민간임대",
+   "region": "경기도 의왕시 백운밸리 도시개발사업 A1BL",
+   "status": "",
+   "posted": "2026-11-23",
+   "apply_start": "2026-11-30",
+   "apply_end": "2026-11-30",
+   "extra": {
+    "address": "경기도 의왕시 백운밸리 도시개발사업 A1BL",
+    "units": 130
+   },
+   "tier": 1,
+   "cities": [
+    "의왕"
+   ],
+   "youth": true,
+   "tags": [],
+   "uid": "applyhome:2026850057",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
   },
   {
    "source": "lh",
@@ -249,6 +252,249 @@
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
+   "source": "applyhome",
+   "source_id": "2026850048",
+   "title": "[공공지원민간임대] 의왕청계역 시티프라디움 디하모니",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850048&pblancNo=2026850048&houseSecd=03",
+   "agency": "주식회사 그린시티건설",
+   "type": "공공지원민간임대",
+   "region": "경기도 의왕시 포일동(의왕청계2 공공주택지구 M-1블록)",
+   "status": "",
+   "posted": "2026-09-14",
+   "apply_start": "2026-09-21",
+   "apply_end": "2026-09-21",
+   "extra": {
+    "address": "경기도 의왕시 포일동(의왕청계2 공공주택지구 M-1블록)",
+    "units": 11
+   },
+   "tier": 1,
+   "cities": [
+    "의왕"
+   ],
+   "youth": true,
+   "tags": [],
+   "uid": "applyhome:2026850048",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
+  },
+  {
+   "source": "applyhome",
+   "source_id": "2026850047",
+   "title": "[공공지원민간임대] 오산세교2지구 A5BL 우미 린 포레아시티",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850047&pblancNo=2026850047&houseSecd=03",
+   "agency": "(주)우미대한제33호위탁관리부동산투자회사",
+   "type": "공공지원민간임대",
+   "region": "경기도 오산시 오산세교2지구 A5BL (오산시 궐동 822번지 일원)",
+   "status": "",
+   "posted": "2026-09-09",
+   "apply_start": "2026-09-14",
+   "apply_end": "2026-09-15",
+   "extra": {
+    "address": "경기도 오산시 오산세교2지구 A5BL (오산시 궐동 822번지 일원)",
+    "units": 195
+   },
+   "tier": 1,
+   "cities": [
+    "오산"
+   ],
+   "youth": true,
+   "tags": [],
+   "uid": "applyhome:2026850047",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
+  },
+  {
+   "source": "applyhome",
+   "source_id": "2026850045",
+   "title": "[공공지원민간임대] 의왕청계역 시티프라디움 디하모니",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850045&pblancNo=2026850045&houseSecd=03",
+   "agency": "주식회사 그린시티건설",
+   "type": "공공지원민간임대",
+   "region": "경기도 의왕시 포일동(의왕청계2 공공주택지구 M-1블록)",
+   "status": "",
+   "posted": "2026-08-19",
+   "apply_start": "2026-08-24",
+   "apply_end": "2026-08-24",
+   "extra": {
+    "address": "경기도 의왕시 포일동(의왕청계2 공공주택지구 M-1블록)",
+    "units": 15
+   },
+   "tier": 1,
+   "cities": [
+    "의왕"
+   ],
+   "youth": true,
+   "tags": [],
+   "uid": "applyhome:2026850045",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
+  },
+  {
+   "source": "applyhome",
+   "source_id": "2026850040",
+   "title": "[공공지원민간임대] 의왕 백운밸리 리젠시빌 란트",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850040&pblancNo=2026850040&houseSecd=03",
+   "agency": "주식회사 리젠시빌주택",
+   "type": "공공지원민간임대",
+   "region": "경기도 의왕시 백운밸리 도시개발사업 A1BL",
+   "status": "",
+   "posted": "2026-08-07",
+   "apply_start": "2026-08-12",
+   "apply_end": "2026-08-12",
+   "extra": {
+    "address": "경기도 의왕시 백운밸리 도시개발사업 A1BL",
+    "units": 220
+   },
+   "tier": 1,
+   "cities": [
+    "의왕"
+   ],
+   "youth": true,
+   "tags": [],
+   "uid": "applyhome:2026850040",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
+  },
+  {
+   "source": "applyhome",
+   "source_id": "2026850036",
+   "title": "[공공지원민간임대] 오산세교2지구 A5BL 우미 린 포레아시티",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850036&pblancNo=2026850036&houseSecd=03",
+   "agency": "(주)우미대한제33호위탁관리부동산투자회사",
+   "type": "공공지원민간임대",
+   "region": "경기도 오산시 오산세교2지구 A5BL (오산시 궐동 822번지 일원)",
+   "status": "",
+   "posted": "2026-07-24",
+   "apply_start": "2026-07-29",
+   "apply_end": "2026-07-30",
+   "extra": {
+    "address": "경기도 오산시 오산세교2지구 A5BL (오산시 궐동 822번지 일원)",
+    "units": 945
+   },
+   "tier": 1,
+   "cities": [
+    "오산"
+   ],
+   "youth": true,
+   "tags": [],
+   "uid": "applyhome:2026850036",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
+  },
+  {
+   "source": "applyhome",
+   "source_id": "2026850037",
+   "title": "[공공지원민간임대] 의왕청계역 시티프라디움 디하모니",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850037&pblancNo=2026850037&houseSecd=03",
+   "agency": "주식회사 그린시티건설",
+   "type": "공공지원민간임대",
+   "region": "경기도 의왕시 포일동(의왕청계2 공공주택지구M-1블록)",
+   "status": "",
+   "posted": "2026-07-10",
+   "apply_start": "2026-07-15",
+   "apply_end": "2026-07-15",
+   "extra": {
+    "address": "경기도 의왕시 포일동(의왕청계2 공공주택지구M-1블록)",
+    "units": 20
+   },
+   "tier": 1,
+   "cities": [
+    "의왕"
+   ],
+   "youth": true,
+   "tags": [],
+   "uid": "applyhome:2026850037",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
+  },
+  {
+   "source": "applyhome",
+   "source_id": "2026850033",
+   "title": "[공공지원민간임대] 의왕 백운밸리 리젠시빌 란트",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850033&pblancNo=2026850033&houseSecd=03",
+   "agency": "주식회사 리젠시빌주택",
+   "type": "공공지원민간임대",
+   "region": "경기도 의왕시 백운밸리 도시개발사업 A1BL",
+   "status": "",
+   "posted": "2026-06-26",
+   "apply_start": "2026-07-01",
+   "apply_end": "2026-07-02",
+   "extra": {
+    "address": "경기도 의왕시 백운밸리 도시개발사업 A1BL",
+    "units": 414
+   },
+   "tier": 1,
+   "cities": [
+    "의왕"
+   ],
+   "youth": true,
+   "tags": [],
+   "uid": "applyhome:2026850033",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
+  },
+  {
+   "source": "applyhome",
+   "source_id": "2026850034",
+   "title": "[공공지원민간임대] 의왕청계역 시티프라디움 디하모니",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850034&pblancNo=2026850034&houseSecd=03",
+   "agency": "주식회사 그린시티건설",
+   "type": "공공지원민간임대",
+   "region": "경기도 의왕시 포일동(의왕청계2 공공주택지구 M-1블록)",
+   "status": "",
+   "posted": "2026-06-18",
+   "apply_start": "2026-06-23",
+   "apply_end": "2026-06-23",
+   "extra": {
+    "address": "경기도 의왕시 포일동(의왕청계2 공공주택지구 M-1블록)",
+    "units": 30
+   },
+   "tier": 1,
+   "cities": [
+    "의왕"
+   ],
+   "youth": true,
+   "tags": [],
+   "uid": "applyhome:2026850034",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
+  },
+  {
+   "source": "applyhome",
+   "source_id": "2026850026",
+   "title": "[공공지원민간임대] 의왕청계역 시티프라디움 디하모니",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850026&pblancNo=2026850026&houseSecd=03",
+   "agency": "주식회사 그린시티건설",
+   "type": "공공지원민간임대",
+   "region": "경기도 의왕시 포일동(의왕청계2 공공주택지구 M-1블록)",
+   "status": "",
+   "posted": "2026-05-15",
+   "apply_start": "2026-05-20",
+   "apply_end": "2026-05-20",
+   "extra": {
+    "address": "경기도 의왕시 포일동(의왕청계2 공공주택지구 M-1블록)",
+    "units": 38
+   },
+   "tier": 1,
+   "cities": [
+    "의왕"
+   ],
+   "youth": true,
+   "tags": [],
+   "uid": "applyhome:2026850026",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
+  },
+  {
    "source": "gh",
    "source_id": "a05cc17f3f6f7053",
    "title": "[정정공고] '26년 상반기 경기행복주택 예비입주자 추가모집 공고",
@@ -273,6 +519,141 @@
    "also": [],
    "stale": false,
    "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "applyhome",
+   "source_id": "2026850020",
+   "title": "[공공지원민간임대] 의왕청계역 시티프라디움 디하모니",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850020&pblancNo=2026850020&houseSecd=03",
+   "agency": "주식회사 그린시티건설",
+   "type": "공공지원민간임대",
+   "region": "경기도 의왕시 포일동(의왕청계2 공공주택지구 M-1블록)",
+   "status": "",
+   "posted": "2026-04-13",
+   "apply_start": "2026-04-20",
+   "apply_end": "2026-04-20",
+   "extra": {
+    "address": "경기도 의왕시 포일동(의왕청계2 공공주택지구 M-1블록)",
+    "units": 53
+   },
+   "tier": 1,
+   "cities": [
+    "의왕"
+   ],
+   "youth": true,
+   "tags": [],
+   "uid": "applyhome:2026850020",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
+  },
+  {
+   "source": "applyhome",
+   "source_id": "2026850019",
+   "title": "[공공지원민간임대] 오산 세교2지구 M1블록 더샵 오산역아크시티",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850019&pblancNo=2026850019&houseSecd=03",
+   "agency": "오산세교아트피에프브이 주식회사",
+   "type": "공공지원민간임대",
+   "region": "경기도 오산시 가수동 453번지 (오산 세교2지구 M1블록)",
+   "status": "",
+   "posted": "2026-03-25",
+   "apply_start": "2026-03-31",
+   "apply_end": "2026-03-31",
+   "extra": {
+    "address": "경기도 오산시 가수동 453번지 (오산 세교2지구 M1블록)",
+    "units": 279
+   },
+   "tier": 1,
+   "cities": [
+    "오산"
+   ],
+   "youth": true,
+   "tags": [],
+   "uid": "applyhome:2026850019",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
+  },
+  {
+   "source": "applyhome",
+   "source_id": "2026850014",
+   "title": "[공공지원민간임대] 의왕청계역 시티프라디움 디하모니",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850014&pblancNo=2026850014&houseSecd=03",
+   "agency": "주식회사 그린시티건설",
+   "type": "공공지원민간임대",
+   "region": "경기도 의왕시 포일동 (의왕청계2 공공주택지구 M-1블록)",
+   "status": "",
+   "posted": "2026-03-12",
+   "apply_start": "2026-03-17",
+   "apply_end": "2026-03-18",
+   "extra": {
+    "address": "경기도 의왕시 포일동 (의왕청계2 공공주택지구 M-1블록)",
+    "units": 160
+   },
+   "tier": 1,
+   "cities": [
+    "의왕"
+   ],
+   "youth": true,
+   "tags": [],
+   "uid": "applyhome:2026850014",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
+  },
+  {
+   "source": "applyhome",
+   "source_id": "2026850004",
+   "title": "[공공지원민간임대] 북수원 이목 시티프라디움 더블리스",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850004&pblancNo=2026850004&houseSecd=03",
+   "agency": "(주)넥스트건설",
+   "type": "공공지원민간임대",
+   "region": "경기도 수원시 장안구 천천동 81-1번지 일원(이목지구D1블록)",
+   "status": "",
+   "posted": "2026-01-28",
+   "apply_start": "2026-02-02",
+   "apply_end": "2026-02-02",
+   "extra": {
+    "address": "경기도 수원시 장안구 천천동 81-1번지 일원(이목지구D1블록)",
+    "units": 12
+   },
+   "tier": 1,
+   "cities": [
+    "수원"
+   ],
+   "youth": true,
+   "tags": [],
+   "uid": "applyhome:2026850004",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
+  },
+  {
+   "source": "applyhome",
+   "source_id": "2026850005",
+   "title": "[공공지원민간임대] 오산 세교2지구 M1블록 더샵 오산역아크시티",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850005&pblancNo=2026850005&houseSecd=03",
+   "agency": "오산세교아트피에프브이 주식회사",
+   "type": "공공지원민간임대",
+   "region": "경기도 오산시 가수동 453번지 (오산 세교2지구 M1블록)",
+   "status": "",
+   "posted": "2026-01-26",
+   "apply_start": "2026-02-03",
+   "apply_end": "2026-02-03",
+   "extra": {
+    "address": "경기도 오산시 가수동 453번지 (오산 세교2지구 M1블록)",
+    "units": 361
+   },
+   "tier": 1,
+   "cities": [
+    "오산"
+   ],
+   "youth": true,
+   "tags": [],
+   "uid": "applyhome:2026850005",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
   },
   {
    "source": "gh",
@@ -945,6 +1326,33 @@
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
+   "source": "applyhome",
+   "source_id": "2026850055",
+   "title": "[공공지원민간임대] 힐스테이트 회룡역파크뷰",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850055&pblancNo=2026850055&houseSecd=03",
+   "agency": "신한자산신탁 주식회사",
+   "type": "공공지원민간임대",
+   "region": "경기도 의정부시 신흥로 43",
+   "status": "",
+   "posted": "2026-11-05",
+   "apply_start": "2026-11-10",
+   "apply_end": "2026-11-10",
+   "extra": {
+    "address": "경기도 의정부시 신흥로 43",
+    "units": 909
+   },
+   "tier": 2,
+   "cities": [
+    "의정부"
+   ],
+   "youth": true,
+   "tags": [],
+   "uid": "applyhome:2026850055",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
+  },
+  {
    "source": "lh",
    "source_id": "2015122300020960",
    "title": "과천지식정보타운 S12블록 행복주택 입주자 모집공고",
@@ -1410,6 +1818,114 @@
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
+   "source": "applyhome",
+   "source_id": "2026850009",
+   "title": "[공공지원민간임대] 고덕국제신도시 서한 에듀센텀",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850009&pblancNo=2026850009&houseSecd=03",
+   "agency": "주식회사 서한하나제4호위탁관리부동산투자회사",
+   "type": "공공지원민간임대",
+   "region": "경기도 평택시 평택고덕지구 A-47BL",
+   "status": "",
+   "posted": "2026-02-27",
+   "apply_start": "2026-03-10",
+   "apply_end": "2026-03-10",
+   "extra": {
+    "address": "경기도 평택시 평택고덕지구 A-47BL",
+    "units": 256
+   },
+   "tier": 2,
+   "cities": [
+    "평택"
+   ],
+   "youth": true,
+   "tags": [],
+   "uid": "applyhome:2026850009",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
+  },
+  {
+   "source": "applyhome",
+   "source_id": "2026850007",
+   "title": "[공공지원민간임대] 양주역 중흥S-클래스",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850007&pblancNo=2026850007&houseSecd=03",
+   "agency": "중흥토건(주)",
+   "type": "공공지원민간임대",
+   "region": "경기도 양주시 남방동 581번지",
+   "status": "",
+   "posted": "2026-02-13",
+   "apply_start": "2026-02-19",
+   "apply_end": "2026-02-19",
+   "extra": {
+    "address": "경기도 양주시 남방동 581번지",
+    "units": 70
+   },
+   "tier": 2,
+   "cities": [
+    "양주"
+   ],
+   "youth": true,
+   "tags": [],
+   "uid": "applyhome:2026850007",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
+  },
+  {
+   "source": "applyhome",
+   "source_id": "2026850003",
+   "title": "[공공지원민간임대] 양주역 중흥S-클래스",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850003&pblancNo=2026850003&houseSecd=03",
+   "agency": "중흥토건(주)",
+   "type": "공공지원민간임대",
+   "region": "경기도 양주시 남방동 581번지",
+   "status": "",
+   "posted": "2026-01-23",
+   "apply_start": "2026-01-28",
+   "apply_end": "2026-01-28",
+   "extra": {
+    "address": "경기도 양주시 남방동 581번지",
+    "units": 80
+   },
+   "tier": 2,
+   "cities": [
+    "양주"
+   ],
+   "youth": true,
+   "tags": [],
+   "uid": "applyhome:2026850003",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
+  },
+  {
+   "source": "applyhome",
+   "source_id": "2025850041",
+   "title": "[공공지원민간임대] 양주역 중흥S-클래스",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2025850041&pblancNo=2025850041&houseSecd=03",
+   "agency": "중흥토건(주)",
+   "type": "공공지원민간임대",
+   "region": "경기도 양주시 남방동 581번지",
+   "status": "",
+   "posted": "2026-01-02",
+   "apply_start": "2026-01-07",
+   "apply_end": "2026-01-07",
+   "extra": {
+    "address": "경기도 양주시 남방동 581번지",
+    "units": 99
+   },
+   "tier": 2,
+   "cities": [
+    "양주"
+   ],
+   "youth": true,
+   "tags": [],
+   "uid": "applyhome:2025850041",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
+  },
+  {
    "source": "gh",
    "source_id": "a8354906796bd6ba",
    "title": "[정정공고] 25년 2차 청년매입임대주택 예비입주자 모집공고",
@@ -1575,64 +2091,6 @@
   },
   {
    "source": "lh",
-   "source_id": "2015122300021127",
-   "title": "[광주전남지역본부] 고령자 매입임대주택 예비입주자 모집",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021127&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-   "agency": "LH",
-   "type": "매입임대",
-   "region": "전국",
-   "status": "접수마감",
-   "posted": "2026-11-26",
-   "apply_start": "2026-12-21",
-   "apply_end": "2026-12-23",
-   "extra": {
-    "upp_type": "주거복지",
-    "address": "",
-    "house_type": "다가구주택",
-    "deposit": 0,
-    "rent": 0
-   },
-   "tier": 3,
-   "cities": [],
-   "youth": false,
-   "tags": [],
-   "uid": "lh:2015122300021127",
-   "also": [
-    {
-     "uid": "myhome:21605",
-     "source": "myhome",
-     "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21605"
-    }
-   ],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "lh",
-   "source_id": "2015122300021105",
-   "title": "[서울지역본부] 고령자 매입임대주택 예비입주자 모집공고",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021105&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-   "agency": "LH",
-   "type": "매입임대",
-   "region": "전국",
-   "status": "공고중",
-   "posted": "2026-11-24",
-   "apply_start": null,
-   "apply_end": "2026-12-23",
-   "extra": {
-    "upp_type": "주거복지"
-   },
-   "tier": 3,
-   "cities": [],
-   "youth": false,
-   "tags": [],
-   "uid": "lh:2015122300021105",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "lh",
    "source_id": "2015122300021134",
    "title": "[정정공고][경기북부] 2026년 3차 신혼·신생아 매입임대Ⅰ예비입주자 모집 공고",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021134&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
@@ -1651,30 +2109,6 @@
    "youth": false,
    "tags": [],
    "uid": "lh:2015122300021134",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "lh",
-   "source_id": "2015122300020998",
-   "title": "부산수영구 고령자형 매입임대주택 예비입주자 모집 공고",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020998&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-   "agency": "LH",
-   "type": "매입임대",
-   "region": "전국",
-   "status": "접수마감",
-   "posted": "2026-11-20",
-   "apply_start": null,
-   "apply_end": "2026-12-02",
-   "extra": {
-    "upp_type": "주거복지"
-   },
-   "tier": 3,
-   "cities": [],
-   "youth": false,
-   "tags": [],
-   "uid": "lh:2015122300020998",
    "also": [],
    "stale": false,
    "first_seen": "2026-12-12T01:23+09:00"
@@ -2061,54 +2495,6 @@
    "youth": false,
    "tags": [],
    "uid": "lh:2015122300020970",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "lh",
-   "source_id": "2015122300020933",
-   "title": "경남 거창군 신원면 다자녀 매입임대주택 예비입주자 모집공고",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020933&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-   "agency": "LH",
-   "type": "매입임대",
-   "region": "전국",
-   "status": "접수마감",
-   "posted": "2026-10-27",
-   "apply_start": null,
-   "apply_end": "2026-11-13",
-   "extra": {
-    "upp_type": "주거복지"
-   },
-   "tier": 3,
-   "cities": [],
-   "youth": false,
-   "tags": [],
-   "uid": "lh:2015122300020933",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "lh",
-   "source_id": "2015122300020928",
-   "title": "경남 의령군 화정면 다자녀 매입임대주택 예비입주자 모집공고",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020928&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-   "agency": "LH",
-   "type": "매입임대",
-   "region": "전국",
-   "status": "접수마감",
-   "posted": "2026-10-27",
-   "apply_start": null,
-   "apply_end": "2026-11-13",
-   "extra": {
-    "upp_type": "주거복지"
-   },
-   "tier": 3,
-   "cities": [],
-   "youth": false,
-   "tags": [],
-   "uid": "lh:2015122300020928",
    "also": [],
    "stale": false,
    "first_seen": "2026-12-12T01:23+09:00"
@@ -3009,6 +3395,42 @@
   },
   {
    "source": "lh",
+   "source_id": "2015122300021127",
+   "title": "[광주전남지역본부] 고령자 매입임대주택 예비입주자 모집",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021127&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "agency": "LH",
+   "type": "매입임대",
+   "region": "전국",
+   "status": "접수마감",
+   "posted": "2026-11-26",
+   "apply_start": "2026-12-21",
+   "apply_end": "2026-12-23",
+   "extra": {
+    "upp_type": "주거복지",
+    "address": "",
+    "house_type": "다가구주택",
+    "deposit": 0,
+    "rent": 0
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": false,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "lh:2015122300021127",
+   "also": [
+    {
+     "uid": "myhome:21605",
+     "source": "myhome",
+     "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21605"
+    }
+   ],
+   "stale": false,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "lh",
    "source_id": "2015122300021126",
    "title": "[전남광주통합특별시] 일반 매입임대주택 예비입주자 모집 공고",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021126&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
@@ -3221,6 +3643,58 @@
   },
   {
    "source": "lh",
+   "source_id": "2015122300021105",
+   "title": "[서울지역본부] 고령자 매입임대주택 예비입주자 모집공고",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021105&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "agency": "LH",
+   "type": "매입임대",
+   "region": "전국",
+   "status": "공고중",
+   "posted": "2026-11-24",
+   "apply_start": null,
+   "apply_end": "2026-12-23",
+   "extra": {
+    "upp_type": "주거복지"
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": false,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "lh:2015122300021105",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "lh",
+   "source_id": "2015122300021086",
+   "title": "[서울지역본부] 일반 매입임대주택 예비입주자 모집공고",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021086&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "agency": "LH",
+   "type": "매입임대",
+   "region": "전국",
+   "status": "공고중",
+   "posted": "2026-11-24",
+   "apply_start": null,
+   "apply_end": "2026-12-23",
+   "extra": {
+    "upp_type": "주거복지"
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "lh:2015122300021086",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "lh",
    "source_id": "2015122300021131",
    "title": "[정정공고]서울삼전,강동천호,LH수서1,LH수서2 행복주택 예비입주자 모집공고",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021131&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
@@ -3241,6 +3715,59 @@
     "관심지역 밖"
    ],
    "uid": "lh:2015122300021131",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "applyhome",
+   "source_id": "2026850058",
+   "title": "[공공지원민간임대] 부경경마공원역 대방 디에트르 더리버(AP1BL)",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850058&pblancNo=2026850058&houseSecd=03",
+   "agency": "대방건설 주식회사",
+   "type": "공공지원민간임대",
+   "region": "부산광역시 강서구 범방동 2008번지",
+   "status": "",
+   "posted": "2026-11-23",
+   "apply_start": "2026-11-30",
+   "apply_end": "2026-12-01",
+   "extra": {
+    "address": "부산광역시 강서구 범방동 2008번지",
+    "units": 78
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "applyhome:2026850058",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
+  },
+  {
+   "source": "lh",
+   "source_id": "2015122300020998",
+   "title": "부산수영구 고령자형 매입임대주택 예비입주자 모집 공고",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020998&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "agency": "LH",
+   "type": "매입임대",
+   "region": "전국",
+   "status": "접수마감",
+   "posted": "2026-11-20",
+   "apply_start": null,
+   "apply_end": "2026-12-02",
+   "extra": {
+    "upp_type": "주거복지"
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": false,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "lh:2015122300020998",
    "also": [],
    "stale": false,
    "first_seen": "2026-12-12T01:23+09:00"
@@ -3582,6 +4109,33 @@
    "also": [],
    "stale": false,
    "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "applyhome",
+   "source_id": "2026850056",
+   "title": "[공공지원민간임대] 서면 지원 더뷰 드림아파트(공공지원민간임대)",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850056&pblancNo=2026850056&houseSecd=03",
+   "agency": "(주)지원홀딩스",
+   "type": "공공지원민간임대",
+   "region": "부산광역시 부산진구 부전동 390-1",
+   "status": "",
+   "posted": "2026-11-17",
+   "apply_start": "2026-11-24",
+   "apply_end": "2026-11-25",
+   "extra": {
+    "address": "부산광역시 부산진구 부전동 390-1",
+    "units": 145
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "applyhome:2026850056",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
   },
   {
    "source": "lh",
@@ -5362,6 +5916,33 @@
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
+   "source": "applyhome",
+   "source_id": "2026850054",
+   "title": "[공공지원민간임대] 부경경마공원역 대방 디에트르 더리버(AP1BL)",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850054&pblancNo=2026850054&houseSecd=03",
+   "agency": "대방건설 주식회사",
+   "type": "공공지원민간임대",
+   "region": "부산광역시 강서구 범방동 2008번지",
+   "status": "",
+   "posted": "2026-11-02",
+   "apply_start": "2026-11-09",
+   "apply_end": "2026-11-10",
+   "extra": {
+    "address": "부산광역시 강서구 범방동 2008번지",
+    "units": 79
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "applyhome:2026850054",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
+  },
+  {
    "source": "lh",
    "source_id": "2015122300020993",
    "title": "평창장평 통합공공임대주택(고령자복지형) 입주자 모집",
@@ -5851,6 +6432,58 @@
     "관심지역 밖"
    ],
    "uid": "lh:2015122300020966",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "lh",
+   "source_id": "2015122300020933",
+   "title": "경남 거창군 신원면 다자녀 매입임대주택 예비입주자 모집공고",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020933&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "agency": "LH",
+   "type": "매입임대",
+   "region": "전국",
+   "status": "접수마감",
+   "posted": "2026-10-27",
+   "apply_start": null,
+   "apply_end": "2026-11-13",
+   "extra": {
+    "upp_type": "주거복지"
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": false,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "lh:2015122300020933",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "lh",
+   "source_id": "2015122300020928",
+   "title": "경남 의령군 화정면 다자녀 매입임대주택 예비입주자 모집공고",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020928&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "agency": "LH",
+   "type": "매입임대",
+   "region": "전국",
+   "status": "접수마감",
+   "posted": "2026-10-27",
+   "apply_start": null,
+   "apply_end": "2026-11-13",
+   "extra": {
+    "upp_type": "주거복지"
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": false,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "lh:2015122300020928",
    "also": [],
    "stale": false,
    "first_seen": "2026-12-12T01:23+09:00"
@@ -6715,6 +7348,33 @@
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
+   "source": "applyhome",
+   "source_id": "2026850052",
+   "title": "[공공지원민간임대] 울산반구 수자인 더센트럴",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850052&pblancNo=2026850052&houseSecd=03",
+   "agency": "(주)울산반구대한제45호위탁관리부동산투자회사",
+   "type": "공공지원민간임대",
+   "region": "울산광역시 중구 반구동 447-19번지",
+   "status": "",
+   "posted": "2026-10-15",
+   "apply_start": "2026-10-20",
+   "apply_end": "2026-10-21",
+   "extra": {
+    "address": "울산광역시 중구 반구동 447-19번지",
+    "units": 118
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "applyhome:2026850052",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
+  },
+  {
    "source": "lh",
    "source_id": "2015122300020879",
    "title": "음성금왕1 50년공공임대주택 예비입주자 모집 공고[2026.10.14]",
@@ -6871,6 +7531,33 @@
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
+   "source": "applyhome",
+   "source_id": "2026850051",
+   "title": "[공공지원민간임대] 부경경마공원역 대방 디에트르 더리버(AP1BL)",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850051&pblancNo=2026850051&houseSecd=03",
+   "agency": "대방건설 주식회사",
+   "type": "공공지원민간임대",
+   "region": "부산광역시 강서구 범방동 2008번지",
+   "status": "",
+   "posted": "2026-10-12",
+   "apply_start": "2026-10-19",
+   "apply_end": "2026-10-20",
+   "extra": {
+    "address": "부산광역시 강서구 범방동 2008번지",
+    "units": 80
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "applyhome:2026850051",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
+  },
+  {
    "source": "myhome",
    "source_id": "21374",
    "title": "익산제3일반산단 행복주택 입주자격완화 추가모집(동호지정,선계약후검증)",
@@ -6898,6 +7585,33 @@
    "also": [],
    "stale": false,
    "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "applyhome",
+   "source_id": "2026850050",
+   "title": "[공공지원민간임대] 서면 지원 더뷰 드림아파트(공공지원민간임대)",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850050&pblancNo=2026850050&houseSecd=03",
+   "agency": "(주)지원홀딩스",
+   "type": "공공지원민간임대",
+   "region": "부산광역시 부산진구 부전동 390-1",
+   "status": "",
+   "posted": "2026-09-29",
+   "apply_start": "2026-10-06",
+   "apply_end": "2026-10-07",
+   "extra": {
+    "address": "부산광역시 부산진구 부전동 390-1",
+    "units": 176
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "applyhome:2026850050",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
   },
   {
    "source": "myhome",
@@ -6988,6 +7702,33 @@
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
+   "source": "applyhome",
+   "source_id": "2026850049",
+   "title": "[공공지원민간임대] 부경경마공원역 대방 디에트르 더리버(AP1BL)",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850049&pblancNo=2026850049&houseSecd=03",
+   "agency": "대방건설 주식회사",
+   "type": "공공지원민간임대",
+   "region": "부산광역시 강서구 범방동 2008번지",
+   "status": "",
+   "posted": "2026-09-21",
+   "apply_start": "2026-09-28",
+   "apply_end": "2026-09-29",
+   "extra": {
+    "address": "부산광역시 강서구 범방동 2008번지",
+    "units": 80
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "applyhome:2026850049",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
+  },
+  {
    "source": "myhome",
    "source_id": "21204",
    "title": "태백장성 국민임대주택 예비입주자 입주자격완화 상시모집",
@@ -7046,6 +7787,33 @@
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
+   "source": "applyhome",
+   "source_id": "2026850046",
+   "title": "[공공지원민간임대] 부경경마공원역 대방 디에트르 더리버(AP1BL)",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850046&pblancNo=2026850046&houseSecd=03",
+   "agency": "대방건설 주식회사",
+   "type": "공공지원민간임대",
+   "region": "부산광역시 강서구 범방동 2008번지",
+   "status": "",
+   "posted": "2026-09-01",
+   "apply_start": "2026-09-07",
+   "apply_end": "2026-09-08",
+   "extra": {
+    "address": "부산광역시 강서구 범방동 2008번지",
+    "units": 81
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "applyhome:2026850046",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
+  },
+  {
    "source": "myhome",
    "source_id": "21083",
    "title": "삼척도계·정선신동 국민임대주택 예비입주자 입주자격완화 공고",
@@ -7073,6 +7841,87 @@
    "also": [],
    "stale": false,
    "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "applyhome",
+   "source_id": "2026850044",
+   "title": "[공공지원민간임대] 울산반구 수자인 더센트럴",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850044&pblancNo=2026850044&houseSecd=03",
+   "agency": "울산반구동아파트피에프브이 주식회사",
+   "type": "공공지원민간임대",
+   "region": "울산광역시 중구 반구동 447-19번지 외 1필지",
+   "status": "",
+   "posted": "2026-08-14",
+   "apply_start": "2026-08-19",
+   "apply_end": "2026-08-20",
+   "extra": {
+    "address": "울산광역시 중구 반구동 447-19번지 외 1필지",
+    "units": 136
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "applyhome:2026850044",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
+  },
+  {
+   "source": "applyhome",
+   "source_id": "2026850042",
+   "title": "[공공지원민간임대] 부경경마공원역 대방 디에트르 더리버(AP1BL)",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850042&pblancNo=2026850042&houseSecd=03",
+   "agency": "대방건설 주식회사",
+   "type": "공공지원민간임대",
+   "region": "부산광역시 강서구 범방동 2008번지",
+   "status": "",
+   "posted": "2026-08-14",
+   "apply_start": "2026-08-19",
+   "apply_end": "2026-08-20",
+   "extra": {
+    "address": "부산광역시 강서구 범방동 2008번지",
+    "units": 82
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "applyhome:2026850042",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
+  },
+  {
+   "source": "applyhome",
+   "source_id": "2026850039",
+   "title": "[공공지원민간임대] 성동스페이스",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850039&pblancNo=2026850039&houseSecd=03",
+   "agency": "주식회사 서울도시재생공간지원위탁관리부동산투자회사",
+   "type": "공공지원민간임대",
+   "region": "서울특별시 성동구 마장로39길 46(마장동 767-7, 8번지)",
+   "status": "",
+   "posted": "2026-08-06",
+   "apply_start": "2026-08-12",
+   "apply_end": "2026-08-14",
+   "extra": {
+    "address": "서울특별시 성동구 마장로39길 46(마장동 767-7, 8번지)",
+    "units": 40
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "applyhome:2026850039",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
   },
   {
    "source": "myhome",
@@ -7104,6 +7953,114 @@
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
+   "source": "applyhome",
+   "source_id": "2026850041",
+   "title": "[공공지원민간임대] 부경경마공원역 대방 디에트르 더리버(AP1BL)",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850041&pblancNo=2026850041&houseSecd=03",
+   "agency": "대방건설 주식회사",
+   "type": "공공지원민간임대",
+   "region": "부산광역시 강서구 범방동 2008번지",
+   "status": "",
+   "posted": "2026-07-28",
+   "apply_start": "2026-08-03",
+   "apply_end": "2026-08-04",
+   "extra": {
+    "address": "부산광역시 강서구 범방동 2008번지",
+    "units": 83
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "applyhome:2026850041",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
+  },
+  {
+   "source": "applyhome",
+   "source_id": "2026850038",
+   "title": "[공공지원민간임대] 부경경마공원역 대방 디에트르 더리버(AP1BL)",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850038&pblancNo=2026850038&houseSecd=03",
+   "agency": "대방건설 주식회사",
+   "type": "공공지원민간임대",
+   "region": "부산광역시 강서구 범방동 2008번지",
+   "status": "",
+   "posted": "2026-07-07",
+   "apply_start": "2026-07-13",
+   "apply_end": "2026-07-14",
+   "extra": {
+    "address": "부산광역시 강서구 범방동 2008번지",
+    "units": 84
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "applyhome:2026850038",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
+  },
+  {
+   "source": "applyhome",
+   "source_id": "2026850010",
+   "title": "[공공지원민간임대] 한화포레나 유성 1단지",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850010&pblancNo=2026850010&houseSecd=03",
+   "agency": "주식회사 평정",
+   "type": "공공지원민간임대",
+   "region": "대전광역시 유성구 학하동 830번지",
+   "status": "",
+   "posted": "2026-07-03",
+   "apply_start": "2026-07-08",
+   "apply_end": "2026-07-09",
+   "extra": {
+    "address": "대전광역시 유성구 학하동 830번지",
+    "units": 157
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "applyhome:2026850010",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
+  },
+  {
+   "source": "applyhome",
+   "source_id": "2026850031",
+   "title": "[공공지원민간임대] 울산반구 수자인 더센트럴",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850031&pblancNo=2026850031&houseSecd=03",
+   "agency": "울산반구동아파트피에프브이 주식회사",
+   "type": "공공지원민간임대",
+   "region": "울산광역시 중구 반구동 447-19번지 외 1필지",
+   "status": "",
+   "posted": "2026-06-26",
+   "apply_start": "2026-07-01",
+   "apply_end": "2026-07-02",
+   "extra": {
+    "address": "울산광역시 중구 반구동 447-19번지 외 1필지",
+    "units": 178
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "applyhome:2026850031",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
+  },
+  {
    "source": "myhome",
    "source_id": "20571",
    "title": "포항블루밸리 행복주택 선착순 동호지정 상시모집(입주자격 완화, 통합공임 일반계층 추가, 선계약 후검증)",
@@ -7133,6 +8090,60 @@
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
+   "source": "applyhome",
+   "source_id": "2026850035",
+   "title": "[공공지원민간임대] 부경경마공원역 대방 디에트르 더리버(AP1BL)",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850035&pblancNo=2026850035&houseSecd=03",
+   "agency": "대방건설 주식회사",
+   "type": "공공지원민간임대",
+   "region": "부산광역시 강서구 범방동 2008번지",
+   "status": "",
+   "posted": "2026-06-19",
+   "apply_start": "2026-06-24",
+   "apply_end": "2026-06-25",
+   "extra": {
+    "address": "부산광역시 강서구 범방동 2008번지",
+    "units": 85
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "applyhome:2026850035",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
+  },
+  {
+   "source": "applyhome",
+   "source_id": "2026850032",
+   "title": "[공공지원민간임대] 서면 지원 더뷰 드림아파트(공공지원민간임대)",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850032&pblancNo=2026850032&houseSecd=03",
+   "agency": "(주)지원홀딩스",
+   "type": "공공지원민간임대",
+   "region": "부산광역시 부산진구 부전동 390-1",
+   "status": "",
+   "posted": "2026-06-12",
+   "apply_start": "2026-06-17",
+   "apply_end": "2026-06-18",
+   "extra": {
+    "address": "부산광역시 부산진구 부전동 390-1",
+    "units": 193
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "applyhome:2026850032",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
+  },
+  {
    "source": "myhome",
    "source_id": "20460",
    "title": "삼척시·정선군 국민임대 예비입주자 상시모집(26.6.10)",
@@ -7160,6 +8171,195 @@
    "also": [],
    "stale": false,
    "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "applyhome",
+   "source_id": "2026850030",
+   "title": "[공공지원민간임대] 부경경마공원역 대방 디에트르 더리버(AP1BL)",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850030&pblancNo=2026850030&houseSecd=03",
+   "agency": "대방건설 주식회사",
+   "type": "공공지원민간임대",
+   "region": "부산광역시 강서구 범방동 2008번지",
+   "status": "",
+   "posted": "2026-06-02",
+   "apply_start": "2026-06-08",
+   "apply_end": "2026-06-09",
+   "extra": {
+    "address": "부산광역시 강서구 범방동 2008번지",
+    "units": 86
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "applyhome:2026850030",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
+  },
+  {
+   "source": "applyhome",
+   "source_id": "2026850029",
+   "title": "[공공지원민간임대] 여수의 봄 더퍼스트 아파트(공공지원민간임대)",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850029&pblancNo=2026850029&houseSecd=03",
+   "agency": "비오엠건설(주)",
+   "type": "공공지원민간임대",
+   "region": "전라남도 여수시 소라면 죽림리 154번지 일원",
+   "status": "",
+   "posted": "2026-05-27",
+   "apply_start": "2026-06-01",
+   "apply_end": "2026-06-02",
+   "extra": {
+    "address": "전라남도 여수시 소라면 죽림리 154번지 일원",
+    "units": 626
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "applyhome:2026850029",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
+  },
+  {
+   "source": "applyhome",
+   "source_id": "2026850028",
+   "title": "[공공지원민간임대] 부경경마공원역 대방 디에트르 더리버(AP1BL)",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850028&pblancNo=2026850028&houseSecd=03",
+   "agency": "대방건설 주식회사",
+   "type": "공공지원민간임대",
+   "region": "부산광역시 강서구 범방동 2008번지",
+   "status": "",
+   "posted": "2026-05-12",
+   "apply_start": "2026-05-18",
+   "apply_end": "2026-05-19",
+   "extra": {
+    "address": "부산광역시 강서구 범방동 2008번지",
+    "units": 87
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "applyhome:2026850028",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
+  },
+  {
+   "source": "applyhome",
+   "source_id": "2026850025",
+   "title": "[공공지원민간임대] 서면 지원 더뷰 드림아파트(공공지원민간임대)",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850025&pblancNo=2026850025&houseSecd=03",
+   "agency": "(주)지원홀딩스",
+   "type": "공공지원민간임대",
+   "region": "부산광역시 부산진구 부전동 390-1",
+   "status": "",
+   "posted": "2026-05-08",
+   "apply_start": "2026-05-13",
+   "apply_end": "2026-05-14",
+   "extra": {
+    "address": "부산광역시 부산진구 부전동 390-1",
+    "units": 213
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "applyhome:2026850025",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
+  },
+  {
+   "source": "applyhome",
+   "source_id": "2026850024",
+   "title": "[공공지원민간임대] 운서역 푸르지오 더 스카이 2차",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850024&pblancNo=2026850024&houseSecd=03",
+   "agency": "(주)인천공항영종제3호위탁관리부동산투자회사",
+   "type": "공공지원민간임대",
+   "region": "인천광역시 중구 운서동 3106-1 일원(영종하늘도시 A9BL)",
+   "status": "",
+   "posted": "2026-04-29",
+   "apply_start": "2026-05-04",
+   "apply_end": "2026-05-04",
+   "extra": {
+    "address": "인천광역시 중구 운서동 3106-1 일원(영종하늘도시 A9BL)",
+    "units": 27
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "applyhome:2026850024",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
+  },
+  {
+   "source": "applyhome",
+   "source_id": "2026850023",
+   "title": "[공공지원민간임대] 부경경마공원역 대방 디에트르 더리버(AP1BL)",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850023&pblancNo=2026850023&houseSecd=03",
+   "agency": "대방건설 주식회사",
+   "type": "공공지원민간임대",
+   "region": "부산광역시 강서구 범방동 2008번지",
+   "status": "",
+   "posted": "2026-04-24",
+   "apply_start": "2026-04-29",
+   "apply_end": "2026-04-30",
+   "extra": {
+    "address": "부산광역시 강서구 범방동 2008번지",
+    "units": 88
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "applyhome:2026850023",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
+  },
+  {
+   "source": "applyhome",
+   "source_id": "2026850021",
+   "title": "[공공지원민간임대] 부경경마공원역 대방 디에트르 더리버(AP1BL)",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850021&pblancNo=2026850021&houseSecd=03",
+   "agency": "대방건설 주식회사",
+   "type": "공공지원민간임대",
+   "region": "부산광역시 강서구 범방동 2008번지",
+   "status": "",
+   "posted": "2026-04-07",
+   "apply_start": "2026-04-13",
+   "apply_end": "2026-04-14",
+   "extra": {
+    "address": "부산광역시 강서구 범방동 2008번지",
+    "units": 89
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "applyhome:2026850021",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
   },
   {
    "source": "myhome",
@@ -7249,6 +8449,33 @@
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
+   "source": "applyhome",
+   "source_id": "2026850017",
+   "title": "[공공지원민간임대] 부경경마공원역 대방 디에트르 더리버(AP1BL)",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850017&pblancNo=2026850017&houseSecd=03",
+   "agency": "대방건설 주식회사",
+   "type": "공공지원민간임대",
+   "region": "부산광역시 강서구 범방동 2008번지",
+   "status": "",
+   "posted": "2026-03-20",
+   "apply_start": "2026-03-25",
+   "apply_end": "2026-03-26",
+   "extra": {
+    "address": "부산광역시 강서구 범방동 2008번지",
+    "units": 87
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "applyhome:2026850017",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
+  },
+  {
    "source": "myhome",
    "source_id": "19696",
    "title": "[청년신혼부부매입임대리츠주택] 충남당진 송산청광플러스원 입주자격완화 상시모집",
@@ -7277,6 +8504,87 @@
    "also": [],
    "stale": false,
    "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "applyhome",
+   "source_id": "2026850016",
+   "title": "[공공지원민간임대] 운서역 푸르지오 더 스카이 2차",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850016&pblancNo=2026850016&houseSecd=03",
+   "agency": "(주)인천공항영종제3호위탁관리부동산투자회사",
+   "type": "공공지원민간임대",
+   "region": "인천광역시 중구 운서동 3106-1 일원(영종하늘도시 A9BL)",
+   "status": "",
+   "posted": "2026-03-10",
+   "apply_start": "2026-03-16",
+   "apply_end": "2026-03-16",
+   "extra": {
+    "address": "인천광역시 중구 운서동 3106-1 일원(영종하늘도시 A9BL)",
+    "units": 847
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "applyhome:2026850016",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
+  },
+  {
+   "source": "applyhome",
+   "source_id": "2026850013",
+   "title": "[공공지원민간임대] 서면 지원 더뷰 드림아파트(공공지원민간임대)",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850013&pblancNo=2026850013&houseSecd=03",
+   "agency": "(주)지원홀딩스",
+   "type": "공공지원민간임대",
+   "region": "부산광역시 부산진구 부전동 390-1",
+   "status": "",
+   "posted": "2026-03-06",
+   "apply_start": "2026-03-11",
+   "apply_end": "2026-03-12",
+   "extra": {
+    "address": "부산광역시 부산진구 부전동 390-1",
+    "units": 257
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "applyhome:2026850013",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
+  },
+  {
+   "source": "applyhome",
+   "source_id": "2026850015",
+   "title": "[공공지원민간임대] 부경경마공원역 대방 디에트르 더리버(AP1BL)",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850015&pblancNo=2026850015&houseSecd=03",
+   "agency": "대방건설 주식회사",
+   "type": "공공지원민간임대",
+   "region": "부산광역시 강서구 범방동 2008번지",
+   "status": "",
+   "posted": "2026-03-04",
+   "apply_start": "2026-03-09",
+   "apply_end": "2026-03-10",
+   "extra": {
+    "address": "부산광역시 강서구 범방동 2008번지",
+    "units": 87
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "applyhome:2026850015",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
   },
   {
    "source": "myhome",
@@ -7336,6 +8644,33 @@
    "also": [],
    "stale": false,
    "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "applyhome",
+   "source_id": "2026850008",
+   "title": "[공공지원민간임대] 부경경마공원역 대방 디에트르 더리버(AP1BL)",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850008&pblancNo=2026850008&houseSecd=03",
+   "agency": "대방건설 주식회사",
+   "type": "공공지원민간임대",
+   "region": "부산광역시 강서구 범방동 2008번지",
+   "status": "",
+   "posted": "2026-02-10",
+   "apply_start": "2026-02-19",
+   "apply_end": "2026-02-20",
+   "extra": {
+    "address": "부산광역시 강서구 범방동 2008번지",
+    "units": 89
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "applyhome:2026850008",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
   },
   {
    "source": "myhome",
@@ -7423,6 +8758,60 @@
    "also": [],
    "stale": false,
    "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "applyhome",
+   "source_id": "2026850002",
+   "title": "[공공지원민간임대] 부경경마공원역 대방 디에트르 더리버(AP1BL)",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850002&pblancNo=2026850002&houseSecd=03",
+   "agency": "대방건설 주식회사",
+   "type": "공공지원민간임대",
+   "region": "부산광역시 강서구 범방동 2008번지",
+   "status": "",
+   "posted": "2026-01-22",
+   "apply_start": "2026-01-27",
+   "apply_end": "2026-01-28",
+   "extra": {
+    "address": "부산광역시 강서구 범방동 2008번지",
+    "units": 92
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "applyhome:2026850002",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
+  },
+  {
+   "source": "applyhome",
+   "source_id": "2026850001",
+   "title": "[공공지원민간임대] 서면 지원 더뷰 드림아파트(공공지원민간임대)",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850001&pblancNo=2026850001&houseSecd=03",
+   "agency": "(주)지원홀딩스",
+   "type": "공공지원민간임대",
+   "region": "부산광역시 부산진구 부전동 390-1",
+   "status": "",
+   "posted": "2026-01-16",
+   "apply_start": "2026-01-21",
+   "apply_end": "2026-01-22",
+   "extra": {
+    "address": "부산광역시 부산진구 부전동 390-1",
+    "units": 292
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "applyhome:2026850001",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:32+09:00"
   },
   {
    "source": "myhome",
