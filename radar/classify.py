@@ -39,7 +39,9 @@ def classify(n: Notice, cfg: dict) -> Notice:
     n.cities = detect_cities(text)
     tags = []
 
-    nationwide = "전국" in text
+    # '[서울지역본부]'처럼 제목에 다른 시·도가 있으면 지역 칸이 '전국'이어도 전국 공고가 아님
+    title_other = [p for p in OTHER_PROVINCES if p in n.title]
+    nationwide = "전국" in text and not title_other
     in_province = bool(n.cities) or any(p in text for p in cfg.get("watch_provinces", ["경기"]))
     other = [p for p in OTHER_PROVINCES if p in text]
     if n.source == "gh":
