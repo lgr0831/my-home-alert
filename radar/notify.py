@@ -7,6 +7,8 @@ import smtplib
 import ssl
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
+from email.header import Header
+from email.utils import formataddr
 from html import escape
 
 DRY_RUN = False
@@ -60,7 +62,7 @@ def send_email(subject: str, text: str, html: str | None = None) -> list[str]:
     port = int(os.environ.get("SMTP_PORT", "465"))
     msg = MIMEMultipart("alternative")
     msg["Subject"] = subject
-    msg["From"] = f"공고 레이더 <{user}>"
+    msg["From"] = formataddr((str(Header("공고 레이더", "utf-8")), user))
     msg["To"] = to
     msg.attach(MIMEText(text, "plain", "utf-8"))
     if html:
