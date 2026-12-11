@@ -36,6 +36,7 @@ def detect_cities(text: str) -> list[str]:
 def classify(n: Notice, cfg: dict) -> Notice:
     text = _text(n)
     title_type = f"{n.title} {n.type}"
+    title_ns = n.title.replace(" ", "")  # '경기 북부' / '경기북부' 둘 다 잡기
     n.cities = detect_cities(text)
     tags = []
 
@@ -52,12 +53,14 @@ def classify(n: Notice, cfg: dict) -> Notice:
     )
 
     has_youth_word = "청년" in title_type
-    youth_type = any(k in title_type for k in cfg.get("youth_keywords", []))
     non_youth = any(k in title_type for k in cfg.get("non_youth_keywords", []))
     # 신혼·고령자 전용 등이 아니면 청년도 신청 가능한 것으로 봄 (놓치지 않는 쪽으로)
     n.youth = has_youth_word or not non_youth
     if has_youth_word:
         tags.append("청년")
+
+    def title_has(key):
+        return any(k.replace(" ", "") in title_ns for k in cfg.get(key, []))
 
     tier1_cities = set(cfg.get("tier1_cities", []))
     if excluded:
@@ -68,17 +71,20 @@ def classify(n: Notice, cfg: dict) -> Notice:
         tags.append("관심지역 밖")
     elif not n.youth:
         n.tier = 3
+        tags.append("청년 대상 아님")
     elif tier1_cities.intersection(n.cities):
         n.tier = 1
-    elif any(k in n.title for k in cfg.get("tier1_title_keywords", [])):
-        n.tier = 1  # 예: [경기남부] → LH 경기남부지역본부 관할(수원 포함)
+    elif title_has("tier2_title_keywords"):
+        n.tier = 2  # 예: [경기북부] → 수원과 먼 권역
+    elif title_has("tier1_title_keywords"):
+        n.tier = 1  # 예: [경기남부] → 수원·용인·화성 등 관할
+    elif nationwide and cfg.get("nationwide_youth_is_tier1", True):
+        n.tier = 1
+        tags.append("전국")
     elif has_youth_word and not n.cities and in_province:
         # 'OO시 외 14개 지역'처럼 제목에 지역이 없는 경기 청년 공고는 수원 포함 가능성이 있어 즉시 알림
         n.tier = 1
         tags.append("지역 여러 곳")
-    elif nationwide and cfg.get("nationwide_youth_is_tier1", True):
-        n.tier = 1
-        tags.append("전국")
     else:
         n.tier = 2
     n.tags = tags

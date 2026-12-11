@@ -7,6 +7,9 @@ tier1_cities: [수원, 용인, 화성, 성남, 오산, 의왕]
 # 제목에 이 말이 있으면 1등급 (LH 경기남부지역본부는 수원·용인·화성 등 관할)
 tier1_title_keywords: [경기남부]
 
+# 제목에 이 말이 있으면 즉시알림 대신 아침 요약 (수원과 먼 권역)
+tier2_title_keywords: [경기북부]
+
 # 관심 광역 — 여기 속하지만 tier1_cities가 아닌 공고는 2등급(아침 요약)
 watch_provinces: [경기]
 
