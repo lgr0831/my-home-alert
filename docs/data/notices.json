@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T01:32+09:00",
+ "updated_at": "2026-12-12T01:39+09:00",
  "tiers": {
   "1": "즉시",
   "2": "요약",
@@ -17,19 +17,19 @@
  "health": {
   "LH": {
    "fail_streak": 0,
-   "last_ok": "2026-12-12T01:32+09:00",
+   "last_ok": "2026-12-12T01:39+09:00",
    "last_count": 217,
    "last_error": null
   },
   "마이홈": {
    "fail_streak": 0,
-   "last_ok": "2026-12-12T01:32+09:00",
+   "last_ok": "2026-12-12T01:39+09:00",
    "last_count": 57,
    "last_error": null
   },
   "GH": {
    "fail_streak": 0,
-   "last_ok": "2026-12-12T01:32+09:00",
+   "last_ok": "2026-12-12T01:39+09:00",
    "last_count": 32,
    "last_error": null
   },
@@ -37,11 +37,75 @@
    "fail_streak": 0,
    "last_error": null,
    "last_fail": "2026-12-12T01:23+09:00",
-   "last_ok": "2026-12-12T01:32+09:00",
+   "last_ok": "2026-12-12T01:39+09:00",
    "last_count": 51
   }
  },
  "notices": [
+  {
+   "source": "lh",
+   "source_id": "2015122300021154",
+   "title": "[경기북부] 2026년 3차 청년 매입임대주택 예비입주자 모집공고",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021154&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "agency": "LH",
+   "type": "매입임대",
+   "region": "경기도",
+   "status": "공고중",
+   "posted": "2026-12-10",
+   "apply_start": "2026-12-14",
+   "apply_end": "2026-12-16",
+   "extra": {
+    "upp_type": "주거복지",
+    "address": "",
+    "house_type": "다가구주택",
+    "deposit": 0,
+    "rent": 0
+   },
+   "tier": 1,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "청년",
+    "지역 여러 곳"
+   ],
+   "uid": "lh:2015122300021154",
+   "also": [
+    {
+     "uid": "myhome:21637",
+     "source": "myhome",
+     "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21637"
+    }
+   ],
+   "stale": false,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "gh",
+   "source_id": "8b1a75c128c777c5",
+   "title": "26년 2차 청년 매입임대주택 예비입주자 모집공고",
+   "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancRentHouseList.do",
+   "agency": "GH",
+   "type": "매입임대",
+   "region": "경기도",
+   "status": "접수마감",
+   "posted": "2026-11-27",
+   "apply_start": null,
+   "apply_end": "2026-12-11",
+   "extra": {
+    "list": "매입임대"
+   },
+   "tier": 1,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "청년",
+    "지역 여러 곳"
+   ],
+   "uid": "gh:8b1a75c128c777c5",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
   {
    "source": "lh",
    "source_id": "2015122300021149",
@@ -496,6 +560,33 @@
   },
   {
    "source": "gh",
+   "source_id": "a6833f7bbebd1572",
+   "title": "(추가) 광주역세권 청년혁신타운 통합공공임대주택 입주자 추가모집 공고",
+   "url": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do",
+   "agency": "GH",
+   "type": "통합공공임대",
+   "region": "광주시",
+   "status": "접수마감",
+   "posted": "2026-05-08",
+   "apply_start": null,
+   "apply_end": "2026-05-22",
+   "extra": {
+    "list": "임대주택"
+   },
+   "tier": 1,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "청년",
+    "지역 여러 곳"
+   ],
+   "uid": "gh:a6833f7bbebd1572",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "gh",
    "source_id": "a05cc17f3f6f7053",
    "title": "[정정공고] '26년 상반기 경기행복주택 예비입주자 추가모집 공고",
    "url": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do",
@@ -516,6 +607,33 @@
    "youth": true,
    "tags": [],
    "uid": "gh:a05cc17f3f6f7053",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "gh",
+   "source_id": "2929daa8e99176db",
+   "title": "26년 1차 청년 매입임대주택 예비입주자 모집공고",
+   "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancRentHouseList.do",
+   "agency": "GH",
+   "type": "매입임대",
+   "region": "경기도",
+   "status": "접수마감",
+   "posted": "2026-04-17",
+   "apply_start": null,
+   "apply_end": "2026-04-30",
+   "extra": {
+    "list": "매입임대"
+   },
+   "tier": 1,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "청년",
+    "지역 여러 곳"
+   ],
+   "uid": "gh:2929daa8e99176db",
    "also": [],
    "stale": false,
    "first_seen": "2026-12-12T01:23+09:00"
@@ -654,6 +772,114 @@
    "also": [],
    "stale": false,
    "first_seen": "2026-12-12T01:32+09:00"
+  },
+  {
+   "source": "gh",
+   "source_id": "a8354906796bd6ba",
+   "title": "[정정공고] 25년 2차 청년매입임대주택 예비입주자 모집공고",
+   "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancRentHouseList.do",
+   "agency": "GH",
+   "type": "매입임대",
+   "region": "경기도",
+   "status": "접수마감",
+   "posted": "2025-11-28",
+   "apply_start": null,
+   "apply_end": "2025-12-17",
+   "extra": {
+    "list": "매입임대"
+   },
+   "tier": 1,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "청년",
+    "지역 여러 곳"
+   ],
+   "uid": "gh:a8354906796bd6ba",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "gh",
+   "source_id": "7f3da5bc49b77ab1",
+   "title": "25년 1차 청년매입임대주택 예비입주자 모집공고",
+   "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancRentHouseList.do",
+   "agency": "GH",
+   "type": "매입임대",
+   "region": "경기도",
+   "status": "접수마감",
+   "posted": "2025-03-28",
+   "apply_start": null,
+   "apply_end": "2025-04-09",
+   "extra": {
+    "list": "매입임대"
+   },
+   "tier": 1,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "청년",
+    "지역 여러 곳"
+   ],
+   "uid": "gh:7f3da5bc49b77ab1",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "gh",
+   "source_id": "dddb6a6fab110b99",
+   "title": "25년 자립준비청년(보호종료아동) 매입임대 상시 예비입주자 모집공고",
+   "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancRentHouseList.do",
+   "agency": "GH",
+   "type": "매입임대",
+   "region": "경기도",
+   "status": "접수마감",
+   "posted": "2025-03-28",
+   "apply_start": null,
+   "apply_end": "2025-12-31",
+   "extra": {
+    "list": "매입임대"
+   },
+   "tier": 1,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "청년",
+    "지역 여러 곳"
+   ],
+   "uid": "gh:dddb6a6fab110b99",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "gh",
+   "source_id": "7682ed18f1ac3d2d",
+   "title": "청년 매입임대주택 (예비)입주자모집(2023년 3차)",
+   "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancRentHouseList.do",
+   "agency": "GH",
+   "type": "매입임대",
+   "region": "경기도",
+   "status": "접수마감",
+   "posted": "2023-09-22",
+   "apply_start": null,
+   "apply_end": "2023-11-02",
+   "extra": {
+    "list": "매입임대"
+   },
+   "tier": 1,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "청년",
+    "지역 여러 곳"
+   ],
+   "uid": "gh:7682ed18f1ac3d2d",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:23+09:00"
   },
   {
    "source": "gh",
@@ -884,42 +1110,6 @@
   },
   {
    "source": "lh",
-   "source_id": "2015122300021154",
-   "title": "[경기북부] 2026년 3차 청년 매입임대주택 예비입주자 모집공고",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021154&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-   "agency": "LH",
-   "type": "매입임대",
-   "region": "경기도",
-   "status": "공고중",
-   "posted": "2026-12-10",
-   "apply_start": "2026-12-14",
-   "apply_end": "2026-12-16",
-   "extra": {
-    "upp_type": "주거복지",
-    "address": "",
-    "house_type": "다가구주택",
-    "deposit": 0,
-    "rent": 0
-   },
-   "tier": 2,
-   "cities": [],
-   "youth": true,
-   "tags": [
-    "청년"
-   ],
-   "uid": "lh:2015122300021154",
-   "also": [
-    {
-     "uid": "myhome:21637",
-     "source": "myhome",
-     "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21637"
-    }
-   ],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "lh",
    "source_id": "2015122300021150",
    "title": "[경기북부] 2026년 기숙사형 청년주택 예비입주자 모집공고 (구리시, 남성전용)",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021150&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
@@ -1062,32 +1252,6 @@
     "청년"
    ],
    "uid": "myhome:21629",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "gh",
-   "source_id": "8b1a75c128c777c5",
-   "title": "26년 2차 청년 매입임대주택 예비입주자 모집공고",
-   "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancRentHouseList.do",
-   "agency": "GH",
-   "type": "매입임대",
-   "region": "경기도",
-   "status": "접수마감",
-   "posted": "2026-11-27",
-   "apply_start": null,
-   "apply_end": "2026-12-11",
-   "extra": {
-    "list": "매입임대"
-   },
-   "tier": 2,
-   "cities": [],
-   "youth": true,
-   "tags": [
-    "청년"
-   ],
-   "uid": "gh:8b1a75c128c777c5",
    "also": [],
    "stale": false,
    "first_seen": "2026-12-12T01:23+09:00"
@@ -1741,32 +1905,6 @@
   },
   {
    "source": "gh",
-   "source_id": "a6833f7bbebd1572",
-   "title": "(추가) 광주역세권 청년혁신타운 통합공공임대주택 입주자 추가모집 공고",
-   "url": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do",
-   "agency": "GH",
-   "type": "통합공공임대",
-   "region": "광주시",
-   "status": "접수마감",
-   "posted": "2026-05-08",
-   "apply_start": null,
-   "apply_end": "2026-05-22",
-   "extra": {
-    "list": "임대주택"
-   },
-   "tier": 2,
-   "cities": [],
-   "youth": true,
-   "tags": [
-    "청년"
-   ],
-   "uid": "gh:a6833f7bbebd1572",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "gh",
    "source_id": "e1612df17b22bd2b",
    "title": "안양 평촌한신더휴아파트 입주자 및 예비입주자 모집",
    "url": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do",
@@ -1787,32 +1925,6 @@
    "youth": true,
    "tags": [],
    "uid": "gh:e1612df17b22bd2b",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "gh",
-   "source_id": "2929daa8e99176db",
-   "title": "26년 1차 청년 매입임대주택 예비입주자 모집공고",
-   "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancRentHouseList.do",
-   "agency": "GH",
-   "type": "매입임대",
-   "region": "경기도",
-   "status": "접수마감",
-   "posted": "2026-04-17",
-   "apply_start": null,
-   "apply_end": "2026-04-30",
-   "extra": {
-    "list": "매입임대"
-   },
-   "tier": 2,
-   "cities": [],
-   "youth": true,
-   "tags": [
-    "청년"
-   ],
-   "uid": "gh:2929daa8e99176db",
    "also": [],
    "stale": false,
    "first_seen": "2026-12-12T01:23+09:00"
@@ -1924,110 +2036,6 @@
    "also": [],
    "stale": false,
    "first_seen": "2026-12-12T01:32+09:00"
-  },
-  {
-   "source": "gh",
-   "source_id": "a8354906796bd6ba",
-   "title": "[정정공고] 25년 2차 청년매입임대주택 예비입주자 모집공고",
-   "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancRentHouseList.do",
-   "agency": "GH",
-   "type": "매입임대",
-   "region": "경기도",
-   "status": "접수마감",
-   "posted": "2025-11-28",
-   "apply_start": null,
-   "apply_end": "2025-12-17",
-   "extra": {
-    "list": "매입임대"
-   },
-   "tier": 2,
-   "cities": [],
-   "youth": true,
-   "tags": [
-    "청년"
-   ],
-   "uid": "gh:a8354906796bd6ba",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "gh",
-   "source_id": "7f3da5bc49b77ab1",
-   "title": "25년 1차 청년매입임대주택 예비입주자 모집공고",
-   "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancRentHouseList.do",
-   "agency": "GH",
-   "type": "매입임대",
-   "region": "경기도",
-   "status": "접수마감",
-   "posted": "2025-03-28",
-   "apply_start": null,
-   "apply_end": "2025-04-09",
-   "extra": {
-    "list": "매입임대"
-   },
-   "tier": 2,
-   "cities": [],
-   "youth": true,
-   "tags": [
-    "청년"
-   ],
-   "uid": "gh:7f3da5bc49b77ab1",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "gh",
-   "source_id": "dddb6a6fab110b99",
-   "title": "25년 자립준비청년(보호종료아동) 매입임대 상시 예비입주자 모집공고",
-   "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancRentHouseList.do",
-   "agency": "GH",
-   "type": "매입임대",
-   "region": "경기도",
-   "status": "접수마감",
-   "posted": "2025-03-28",
-   "apply_start": null,
-   "apply_end": "2025-12-31",
-   "extra": {
-    "list": "매입임대"
-   },
-   "tier": 2,
-   "cities": [],
-   "youth": true,
-   "tags": [
-    "청년"
-   ],
-   "uid": "gh:dddb6a6fab110b99",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "gh",
-   "source_id": "7682ed18f1ac3d2d",
-   "title": "청년 매입임대주택 (예비)입주자모집(2023년 3차)",
-   "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancRentHouseList.do",
-   "agency": "GH",
-   "type": "매입임대",
-   "region": "경기도",
-   "status": "접수마감",
-   "posted": "2023-09-22",
-   "apply_start": null,
-   "apply_end": "2023-11-02",
-   "extra": {
-    "list": "매입임대"
-   },
-   "tier": 2,
-   "cities": [],
-   "youth": true,
-   "tags": [
-    "청년"
-   ],
-   "uid": "gh:7682ed18f1ac3d2d",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
   },
   {
    "source": "gh",
