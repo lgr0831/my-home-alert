@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T17:16+09:00",
+ "updated_at": "2026-12-12T20:27+09:00",
  "tiers": {
   "1": "즉시",
   "2": "요약",
@@ -17,19 +17,19 @@
  "health": {
   "LH": {
    "fail_streak": 0,
-   "last_ok": "2026-12-12T17:16+09:00",
+   "last_ok": "2026-12-12T20:26+09:00",
    "last_count": 217,
    "last_error": null
   },
   "마이홈": {
    "fail_streak": 0,
-   "last_ok": "2026-12-12T17:16+09:00",
+   "last_ok": "2026-12-12T20:26+09:00",
    "last_count": 57,
    "last_error": null
   },
   "GH": {
    "fail_streak": 0,
-   "last_ok": "2026-12-12T17:16+09:00",
+   "last_ok": "2026-12-12T20:27+09:00",
    "last_count": 32,
    "last_error": null
   },
@@ -37,7 +37,7 @@
    "fail_streak": 0,
    "last_error": null,
    "last_fail": "2026-12-12T01:23+09:00",
-   "last_ok": "2026-12-12T17:16+09:00",
+   "last_ok": "2026-12-12T20:27+09:00",
    "last_count": 51
   }
  },
@@ -3672,32 +3672,6 @@
   },
   {
    "source": "lh",
-   "source_id": "2015122300021086",
-   "title": "[서울지역본부] 일반 매입임대주택 예비입주자 모집공고",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021086&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-   "agency": "LH",
-   "type": "매입임대",
-   "region": "전국",
-   "status": "공고중",
-   "posted": "2026-11-24",
-   "apply_start": null,
-   "apply_end": "2026-12-23",
-   "extra": {
-    "upp_type": "주거복지"
-   },
-   "tier": 4,
-   "cities": [],
-   "youth": true,
-   "tags": [
-    "관심지역 밖"
-   ],
-   "uid": "lh:2015122300021086",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "lh",
    "source_id": "2015122300021105",
    "title": "[서울지역본부] 고령자 매입임대주택 예비입주자 모집공고",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021105&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
@@ -3718,6 +3692,32 @@
     "관심지역 밖"
    ],
    "uid": "lh:2015122300021105",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "lh",
+   "source_id": "2015122300021086",
+   "title": "[서울지역본부] 일반 매입임대주택 예비입주자 모집공고",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021086&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "agency": "LH",
+   "type": "매입임대",
+   "region": "전국",
+   "status": "공고중",
+   "posted": "2026-11-24",
+   "apply_start": null,
+   "apply_end": "2026-12-23",
+   "extra": {
+    "upp_type": "주거복지"
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "lh:2015122300021086",
    "also": [],
    "stale": false,
    "first_seen": "2026-12-12T01:23+09:00"
@@ -4194,32 +4194,6 @@
   },
   {
    "source": "lh",
-   "source_id": "2015122300021069",
-   "title": "양산시 국민임대주택 예비입주자 완화 모집('26.11.16)_소득, 자산, 무주택 요건 완화 / 계약금 인하",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021069&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-   "agency": "LH",
-   "type": "국민임대",
-   "region": "경상남도",
-   "status": "접수마감",
-   "posted": "2026-11-16",
-   "apply_start": null,
-   "apply_end": "2026-12-02",
-   "extra": {
-    "upp_type": "임대주택"
-   },
-   "tier": 4,
-   "cities": [],
-   "youth": true,
-   "tags": [
-    "관심지역 밖"
-   ],
-   "uid": "lh:2015122300021069",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "lh",
    "source_id": "2015122300021094",
    "title": "[정정공고]양산시 국민임대주택 예비입주자 완화 모집('26.11.16)_소득, 자산, 무주택 요건 완화 / 계약금 인하",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021094&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
@@ -4240,6 +4214,32 @@
     "관심지역 밖"
    ],
    "uid": "lh:2015122300021094",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "lh",
+   "source_id": "2015122300021069",
+   "title": "양산시 국민임대주택 예비입주자 완화 모집('26.11.16)_소득, 자산, 무주택 요건 완화 / 계약금 인하",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021069&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+   "agency": "LH",
+   "type": "국민임대",
+   "region": "경상남도",
+   "status": "접수마감",
+   "posted": "2026-11-16",
+   "apply_start": null,
+   "apply_end": "2026-12-02",
+   "extra": {
+    "upp_type": "임대주택"
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "lh:2015122300021069",
    "also": [],
    "stale": false,
    "first_seen": "2026-12-12T01:23+09:00"
@@ -4422,6 +4422,32 @@
     "관심지역 밖"
    ],
    "uid": "lh:2015122300021008",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "lh",
+   "source_id": "2015122300021095",
+   "title": "창원시 지역 진해청안해오름, 진해청안그린빌 국민임대주택 예비입주자 모집 공고(26.11.16.)",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021095&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+   "agency": "LH",
+   "type": "국민임대",
+   "region": "경상남도",
+   "status": "접수마감",
+   "posted": "2026-11-16",
+   "apply_start": null,
+   "apply_end": "2026-11-26",
+   "extra": {
+    "upp_type": "임대주택"
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "lh:2015122300021095",
    "also": [],
    "stale": false,
    "first_seen": "2026-12-12T01:23+09:00"
@@ -4812,32 +4838,6 @@
     "관심지역 밖"
    ],
    "uid": "lh:2015122300021003",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "lh",
-   "source_id": "2015122300021095",
-   "title": "창원시 지역 진해청안해오름, 진해청안그린빌 국민임대주택 예비입주자 모집 공고(26.11.16.)",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021095&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-   "agency": "LH",
-   "type": "국민임대",
-   "region": "경상남도",
-   "status": "접수마감",
-   "posted": "2026-11-16",
-   "apply_start": null,
-   "apply_end": "2026-11-26",
-   "extra": {
-    "upp_type": "임대주택"
-   },
-   "tier": 4,
-   "cities": [],
-   "youth": true,
-   "tags": [
-    "관심지역 밖"
-   ],
-   "uid": "lh:2015122300021095",
    "also": [],
    "stale": false,
    "first_seen": "2026-12-12T01:23+09:00"
@@ -5754,32 +5754,6 @@
   },
   {
    "source": "lh",
-   "source_id": "2015122300021024",
-   "title": "인천논현2단지 국임임대주택 예비입주자 모집 공고",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021024&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-   "agency": "LH",
-   "type": "국민임대",
-   "region": "인천광역시",
-   "status": "접수마감",
-   "posted": "2026-11-05",
-   "apply_start": null,
-   "apply_end": "2026-11-18",
-   "extra": {
-    "upp_type": "임대주택"
-   },
-   "tier": 4,
-   "cities": [],
-   "youth": true,
-   "tags": [
-    "관심지역 밖"
-   ],
-   "uid": "lh:2015122300021024",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "lh",
    "source_id": "2015122300020987",
    "title": "'26년 11월 인천시 남동구 국민임대주택 예비입주자 모집 공고(2026.11.05.)",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020987&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
@@ -5800,6 +5774,32 @@
     "관심지역 밖"
    ],
    "uid": "lh:2015122300020987",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "lh",
+   "source_id": "2015122300021024",
+   "title": "인천논현2단지 국임임대주택 예비입주자 모집 공고",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021024&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+   "agency": "LH",
+   "type": "국민임대",
+   "region": "인천광역시",
+   "status": "접수마감",
+   "posted": "2026-11-05",
+   "apply_start": null,
+   "apply_end": "2026-11-18",
+   "extra": {
+    "upp_type": "임대주택"
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "lh:2015122300021024",
    "also": [],
    "stale": false,
    "first_seen": "2026-12-12T01:23+09:00"

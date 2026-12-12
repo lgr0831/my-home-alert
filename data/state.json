@@ -2,21 +2,21 @@
  "health": {
   "lh": {
    "fail_streak": 0,
-   "last_ok": "2026-12-12T17:16+09:00",
+   "last_ok": "2026-12-12T20:26+09:00",
    "last_count": 217,
    "last_error": null,
    "alerted": false
   },
   "myhome": {
    "fail_streak": 0,
-   "last_ok": "2026-12-12T17:16+09:00",
+   "last_ok": "2026-12-12T20:26+09:00",
    "last_count": 57,
    "last_error": null,
    "alerted": false
   },
   "gh": {
    "fail_streak": 0,
-   "last_ok": "2026-12-12T17:16+09:00",
+   "last_ok": "2026-12-12T20:27+09:00",
    "last_count": 32,
    "last_error": null,
    "alerted": false
@@ -25,7 +25,7 @@
    "fail_streak": 0,
    "last_error": null,
    "last_fail": "2026-12-12T01:23+09:00",
-   "last_ok": "2026-12-12T17:16+09:00",
+   "last_ok": "2026-12-12T20:27+09:00",
    "last_count": 51,
    "alerted": false
   }
@@ -391,7 +391,7 @@
  },
  "pending_digest": [],
  "initialized": true,
- "last_run": "2026-12-12T17:16+09:00",
+ "last_run": "2026-12-12T20:27+09:00",
  "reminded": {},
  "last_digest": "2026-12-12"
 }
