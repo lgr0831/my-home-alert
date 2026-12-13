@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T20:27+09:00",
+ "updated_at": "2026-12-13T09:17+09:00",
  "tiers": {
   "1": "즉시",
   "2": "요약",
@@ -17,27 +17,28 @@
  "health": {
   "LH": {
    "fail_streak": 0,
-   "last_ok": "2026-12-12T20:26+09:00",
-   "last_count": 217,
+   "last_ok": "2026-12-13T09:17+09:00",
+   "last_count": 214,
    "last_error": null
   },
   "마이홈": {
    "fail_streak": 0,
-   "last_ok": "2026-12-12T20:26+09:00",
+   "last_ok": "2026-12-13T09:17+09:00",
    "last_count": 57,
    "last_error": null
   },
   "GH": {
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_ok": "2026-12-12T20:27+09:00",
    "last_count": 32,
-   "last_error": null
+   "last_error": "SourceError: GH 목록에서 공고를 한 건도 읽지 못함 ",
+   "last_fail": "2026-12-13T09:17+09:00"
   },
   "청약홈(민간임대)": {
    "fail_streak": 0,
    "last_error": null,
    "last_fail": "2026-12-12T01:23+09:00",
-   "last_ok": "2026-12-12T20:27+09:00",
+   "last_ok": "2026-12-13T09:17+09:00",
    "last_count": 51
   }
  },
@@ -100,7 +101,7 @@
    ],
    "uid": "gh:8b1a75c128c777c5",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -335,7 +336,7 @@
    "tags": [],
    "uid": "gh:037c2630332c096b",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -605,7 +606,7 @@
    ],
    "uid": "gh:a6833f7bbebd1572",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -631,7 +632,7 @@
    "tags": [],
    "uid": "gh:a05cc17f3f6f7053",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -658,7 +659,7 @@
    ],
    "uid": "gh:2929daa8e99176db",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -820,7 +821,7 @@
    ],
    "uid": "gh:a8354906796bd6ba",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -847,7 +848,7 @@
    ],
    "uid": "gh:7f3da5bc49b77ab1",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -874,7 +875,7 @@
    ],
    "uid": "gh:dddb6a6fab110b99",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -901,111 +902,7 @@
    ],
    "uid": "gh:7682ed18f1ac3d2d",
    "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "gh",
-   "source_id": "6f8de6cd0c273bbf",
-   "title": "e편한세상초지역센트럴포레(59형) 장기전세주택 예비입주자 모집",
-   "url": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do",
-   "agency": "GH",
-   "type": "장기전세",
-   "region": "안산시",
-   "status": "공고중",
-   "posted": "2026-12-11",
-   "apply_start": null,
-   "apply_end": "2026-12-24",
-   "extra": {
-    "list": "임대주택"
-   },
-   "tier": 2,
-   "cities": [
-    "안산"
-   ],
-   "youth": true,
-   "tags": [],
-   "uid": "gh:6f8de6cd0c273bbf",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "gh",
-   "source_id": "4ccbd50d02a850ff",
-   "title": "힐스테이트 구리역(59형) 장기전세주택 입주자 및 예비입주자 모집",
-   "url": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do",
-   "agency": "GH",
-   "type": "장기전세",
-   "region": "구리시",
-   "status": "공고중",
-   "posted": "2026-12-11",
-   "apply_start": null,
-   "apply_end": "2026-12-24",
-   "extra": {
-    "list": "임대주택"
-   },
-   "tier": 2,
-   "cities": [
-    "구리"
-   ],
-   "youth": true,
-   "tags": [],
-   "uid": "gh:4ccbd50d02a850ff",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "gh",
-   "source_id": "86c0720f4f172944",
-   "title": "의정부역푸르지오더센트럴(39형) 장기전세주택 입주자 및 예비입주자 모집",
-   "url": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do",
-   "agency": "GH",
-   "type": "장기전세",
-   "region": "의정부시",
-   "status": "공고중",
-   "posted": "2026-12-11",
-   "apply_start": null,
-   "apply_end": "2026-12-24",
-   "extra": {
-    "list": "임대주택"
-   },
-   "tier": 2,
-   "cities": [
-    "의정부"
-   ],
-   "youth": true,
-   "tags": [],
-   "uid": "gh:86c0720f4f172944",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "gh",
-   "source_id": "9c1b47a0da44d3a4",
-   "title": "(고양)대곡역 두산위브(34형) 장기전세주택 예비입주자 모집",
-   "url": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do",
-   "agency": "GH",
-   "type": "장기전세",
-   "region": "고양시",
-   "status": "공고중",
-   "posted": "2026-12-11",
-   "apply_start": null,
-   "apply_end": "2026-12-24",
-   "extra": {
-    "list": "임대주택"
-   },
-   "tier": 2,
-   "cities": [
-    "고양"
-   ],
-   "youth": true,
-   "tags": [],
-   "uid": "gh:9c1b47a0da44d3a4",
-   "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -1047,6 +944,110 @@
     }
    ],
    "stale": false,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "gh",
+   "source_id": "6f8de6cd0c273bbf",
+   "title": "e편한세상초지역센트럴포레(59형) 장기전세주택 예비입주자 모집",
+   "url": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do",
+   "agency": "GH",
+   "type": "장기전세",
+   "region": "안산시",
+   "status": "공고중",
+   "posted": "2026-12-11",
+   "apply_start": null,
+   "apply_end": "2026-12-24",
+   "extra": {
+    "list": "임대주택"
+   },
+   "tier": 2,
+   "cities": [
+    "안산"
+   ],
+   "youth": true,
+   "tags": [],
+   "uid": "gh:6f8de6cd0c273bbf",
+   "also": [],
+   "stale": true,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "gh",
+   "source_id": "4ccbd50d02a850ff",
+   "title": "힐스테이트 구리역(59형) 장기전세주택 입주자 및 예비입주자 모집",
+   "url": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do",
+   "agency": "GH",
+   "type": "장기전세",
+   "region": "구리시",
+   "status": "공고중",
+   "posted": "2026-12-11",
+   "apply_start": null,
+   "apply_end": "2026-12-24",
+   "extra": {
+    "list": "임대주택"
+   },
+   "tier": 2,
+   "cities": [
+    "구리"
+   ],
+   "youth": true,
+   "tags": [],
+   "uid": "gh:4ccbd50d02a850ff",
+   "also": [],
+   "stale": true,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "gh",
+   "source_id": "86c0720f4f172944",
+   "title": "의정부역푸르지오더센트럴(39형) 장기전세주택 입주자 및 예비입주자 모집",
+   "url": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do",
+   "agency": "GH",
+   "type": "장기전세",
+   "region": "의정부시",
+   "status": "공고중",
+   "posted": "2026-12-11",
+   "apply_start": null,
+   "apply_end": "2026-12-24",
+   "extra": {
+    "list": "임대주택"
+   },
+   "tier": 2,
+   "cities": [
+    "의정부"
+   ],
+   "youth": true,
+   "tags": [],
+   "uid": "gh:86c0720f4f172944",
+   "also": [],
+   "stale": true,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "gh",
+   "source_id": "9c1b47a0da44d3a4",
+   "title": "(고양)대곡역 두산위브(34형) 장기전세주택 예비입주자 모집",
+   "url": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do",
+   "agency": "GH",
+   "type": "장기전세",
+   "region": "고양시",
+   "status": "공고중",
+   "posted": "2026-12-11",
+   "apply_start": null,
+   "apply_end": "2026-12-24",
+   "extra": {
+    "list": "임대주택"
+   },
+   "tier": 2,
+   "cities": [
+    "고양"
+   ],
+   "youth": true,
+   "tags": [],
+   "uid": "gh:9c1b47a0da44d3a4",
+   "also": [],
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -1206,6 +1207,32 @@
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
+   "source": "lh",
+   "source_id": "2015122300021172",
+   "title": "20261207_부천시 행복주택 예비입주자 모집공고",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021172&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+   "agency": "LH",
+   "type": "행복주택",
+   "region": "경기도",
+   "status": "정정공고중",
+   "posted": "2026-12-07",
+   "apply_start": null,
+   "apply_end": "2026-12-23",
+   "extra": {
+    "upp_type": "임대주택"
+   },
+   "tier": 2,
+   "cities": [
+    "부천"
+   ],
+   "youth": true,
+   "tags": [],
+   "uid": "lh:2015122300021172",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
    "source": "gh",
    "source_id": "5c429cf3ab983694",
    "title": "김포한강 호수마을이편한세상3단지 잔여세대 일반매각 공고",
@@ -1228,31 +1255,31 @@
    "tags": [],
    "uid": "gh:5c429cf3ab983694",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
    "source": "lh",
-   "source_id": "2015122300021172",
-   "title": "20261207_부천시 행복주택 예비입주자 모집공고",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021172&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+   "source_id": "2015122300021161",
+   "title": "하남풍산3단지 국민임대 예비입주자 모집",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021161&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
    "agency": "LH",
-   "type": "행복주택",
+   "type": "국민임대",
    "region": "경기도",
    "status": "정정공고중",
-   "posted": "2026-12-07",
+   "posted": "2026-12-04",
    "apply_start": null,
-   "apply_end": "2026-12-23",
+   "apply_end": "2026-12-16",
    "extra": {
     "upp_type": "임대주택"
    },
    "tier": 2,
    "cities": [
-    "부천"
+    "하남"
    ],
    "youth": true,
    "tags": [],
-   "uid": "lh:2015122300021172",
+   "uid": "lh:2015122300021161",
    "also": [],
    "stale": false,
    "first_seen": "2026-12-12T01:23+09:00"
@@ -1281,33 +1308,7 @@
    "tags": [],
    "uid": "gh:25789a7ee13c18f9",
    "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "lh",
-   "source_id": "2015122300021161",
-   "title": "하남풍산3단지 국민임대 예비입주자 모집",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021161&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-   "agency": "LH",
-   "type": "국민임대",
-   "region": "경기도",
-   "status": "정정공고중",
-   "posted": "2026-12-04",
-   "apply_start": null,
-   "apply_end": "2026-12-16",
-   "extra": {
-    "upp_type": "임대주택"
-   },
-   "tier": 2,
-   "cities": [
-    "하남"
-   ],
-   "youth": true,
-   "tags": [],
-   "uid": "lh:2015122300021161",
-   "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -1364,7 +1365,7 @@
    "tags": [],
    "uid": "gh:54e6f05ba8985edf",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -1469,7 +1470,7 @@
    "tags": [],
    "uid": "gh:4c6f975838a3f5a6",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -1493,7 +1494,7 @@
    "tags": [],
    "uid": "gh:a8b19a8da86cb9d9",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -1519,33 +1520,7 @@
    "tags": [],
    "uid": "gh:eb0a912b2c86126f",
    "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "gh",
-   "source_id": "6430a23c8cb2c99c",
-   "title": "(의정부)탑석센트럴자이(49형) 장기전세주택 입주자 및 예비입주자 모집",
-   "url": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do",
-   "agency": "GH",
-   "type": "장기전세",
-   "region": "의정부시",
-   "status": "접수마감",
-   "posted": "2026-11-06",
-   "apply_start": null,
-   "apply_end": "2026-11-16",
-   "extra": {
-    "list": "임대주택"
-   },
-   "tier": 2,
-   "cities": [
-    "의정부"
-   ],
-   "youth": true,
-   "tags": [],
-   "uid": "gh:6430a23c8cb2c99c",
-   "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -1573,6 +1548,32 @@
    "uid": "lh:0000061206",
    "also": [],
    "stale": false,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "gh",
+   "source_id": "6430a23c8cb2c99c",
+   "title": "(의정부)탑석센트럴자이(49형) 장기전세주택 입주자 및 예비입주자 모집",
+   "url": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do",
+   "agency": "GH",
+   "type": "장기전세",
+   "region": "의정부시",
+   "status": "접수마감",
+   "posted": "2026-11-06",
+   "apply_start": null,
+   "apply_end": "2026-11-16",
+   "extra": {
+    "list": "임대주택"
+   },
+   "tier": 2,
+   "cities": [
+    "의정부"
+   ],
+   "youth": true,
+   "tags": [],
+   "uid": "gh:6430a23c8cb2c99c",
+   "also": [],
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -1861,7 +1862,7 @@
    "tags": [],
    "uid": "gh:a06a5c4c77b60eab",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -1887,7 +1888,7 @@
    "tags": [],
    "uid": "gh:74382b51ec92cc68",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -1911,7 +1912,7 @@
    "tags": [],
    "uid": "gh:825ac836de19c46f",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -1938,7 +1939,7 @@
    "tags": [],
    "uid": "gh:a819258013b8a6fe",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -1965,7 +1966,7 @@
    "tags": [],
    "uid": "gh:4f06b92065af9897",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -1989,7 +1990,7 @@
    "tags": [],
    "uid": "gh:0eb011a9a3e2023f",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -2015,7 +2016,7 @@
    "tags": [],
    "uid": "gh:3e8aa2b12875a101",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -2042,7 +2043,7 @@
    "tags": [],
    "uid": "gh:768ade2ae583db2b",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -2066,7 +2067,7 @@
    "tags": [],
    "uid": "gh:08896e66ffafcafa",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -2093,7 +2094,7 @@
    "tags": [],
    "uid": "gh:3afec8e602904450",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -2117,7 +2118,7 @@
    "tags": [],
    "uid": "gh:96d1388690af299e",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -2143,7 +2144,7 @@
    "tags": [],
    "uid": "gh:e1612df17b22bd2b",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -5754,32 +5755,6 @@
   },
   {
    "source": "lh",
-   "source_id": "2015122300020987",
-   "title": "'26년 11월 인천시 남동구 국민임대주택 예비입주자 모집 공고(2026.11.05.)",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020987&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-   "agency": "LH",
-   "type": "국민임대",
-   "region": "인천광역시",
-   "status": "접수마감",
-   "posted": "2026-11-05",
-   "apply_start": null,
-   "apply_end": "2026-11-17",
-   "extra": {
-    "upp_type": "임대주택"
-   },
-   "tier": 4,
-   "cities": [],
-   "youth": true,
-   "tags": [
-    "관심지역 밖"
-   ],
-   "uid": "lh:2015122300020987",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "lh",
    "source_id": "2015122300021024",
    "title": "인천논현2단지 국임임대주택 예비입주자 모집 공고",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021024&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
@@ -5800,6 +5775,32 @@
     "관심지역 밖"
    ],
    "uid": "lh:2015122300021024",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "lh",
+   "source_id": "2015122300020987",
+   "title": "'26년 11월 인천시 남동구 국민임대주택 예비입주자 모집 공고(2026.11.05.)",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020987&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+   "agency": "LH",
+   "type": "국민임대",
+   "region": "인천광역시",
+   "status": "접수마감",
+   "posted": "2026-11-05",
+   "apply_start": null,
+   "apply_end": "2026-11-17",
+   "extra": {
+    "upp_type": "임대주택"
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "lh:2015122300020987",
    "also": [],
    "stale": false,
    "first_seen": "2026-12-12T01:23+09:00"
@@ -7477,84 +7478,6 @@
     "관심지역 밖"
    ],
    "uid": "lh:2015122300020899",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "lh",
-   "source_id": "2015122300020898",
-   "title": "[정정공고][조기접수마감]양산 삼성파크빌 자격완화 입주자 선착순 모집(2026.09.30)",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020898&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-   "agency": "LH",
-   "type": "국민임대",
-   "region": "경상남도",
-   "status": "접수마감",
-   "posted": "2026-10-12",
-   "apply_start": null,
-   "apply_end": "2026-10-12",
-   "extra": {
-    "upp_type": "임대주택"
-   },
-   "tier": 4,
-   "cities": [],
-   "youth": true,
-   "tags": [
-    "관심지역 밖"
-   ],
-   "uid": "lh:2015122300020898",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "lh",
-   "source_id": "0000061184",
-   "title": "충북혁신 4단지 10년분양전환공공임대주택 예비입주자 모집공고('26.10.12)",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061184&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026",
-   "agency": "LH",
-   "type": "공공임대",
-   "region": "충청북도",
-   "status": "접수마감",
-   "posted": "2026-10-12",
-   "apply_start": null,
-   "apply_end": "2026-10-26",
-   "extra": {
-    "upp_type": "임대주택"
-   },
-   "tier": 4,
-   "cities": [],
-   "youth": true,
-   "tags": [
-    "임대 외"
-   ],
-   "uid": "lh:0000061184",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "lh",
-   "source_id": "2015122300020895",
-   "title": "익산부송3단지 50년 공공임대 예비입주자 모집",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020895&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
-   "agency": "LH",
-   "type": "공공임대",
-   "region": "전북특별자치도",
-   "status": "접수마감",
-   "posted": "2026-10-12",
-   "apply_start": null,
-   "apply_end": "2026-10-27",
-   "extra": {
-    "upp_type": "임대주택"
-   },
-   "tier": 4,
-   "cities": [],
-   "youth": true,
-   "tags": [
-    "관심지역 밖"
-   ],
-   "uid": "lh:2015122300020895",
    "also": [],
    "stale": false,
    "first_seen": "2026-12-12T01:23+09:00"
