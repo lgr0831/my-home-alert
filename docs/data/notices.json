@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T07:51+09:00",
+ "updated_at": "2026-12-16T00:39+09:00",
  "tiers": {
   "1": "즉시",
   "2": "요약",
@@ -17,19 +17,19 @@
  "health": {
   "LH": {
    "fail_streak": 0,
-   "last_ok": "2026-12-15T07:51+09:00",
+   "last_ok": "2026-12-16T00:38+09:00",
    "last_count": 213,
    "last_error": null
   },
   "마이홈": {
    "fail_streak": 0,
-   "last_ok": "2026-12-15T07:51+09:00",
-   "last_count": 58,
+   "last_ok": "2026-12-16T00:38+09:00",
+   "last_count": 68,
    "last_error": null
   },
   "GH": {
    "fail_streak": 0,
-   "last_ok": "2026-12-15T07:51+09:00",
+   "last_ok": "2026-12-16T00:39+09:00",
    "last_count": 32,
    "last_error": null,
    "last_fail": "2026-12-13T22:39+09:00"
@@ -38,7 +38,7 @@
    "fail_streak": 0,
    "last_error": null,
    "last_fail": "2026-12-12T01:23+09:00",
-   "last_ok": "2026-12-15T07:51+09:00",
+   "last_ok": "2026-12-16T00:39+09:00",
    "last_count": 52
   }
  },
@@ -906,6 +906,42 @@
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
+   "source": "lh",
+   "source_id": "2015122300021199",
+   "title": "광주하남·우산·영광단주 행복주택 입주자격완화 예비입주자 모집",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021199&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+   "agency": "LH",
+   "type": "행복주택",
+   "region": "전남광주통합특별시",
+   "status": "공고중",
+   "posted": "2026-12-15",
+   "apply_start": "2026-12-28",
+   "apply_end": "2026-12-29",
+   "extra": {
+    "upp_type": "임대주택",
+    "address": "전남광주통합특별시 영광군 영광읍 옥당로1길 34 ",
+    "house_type": "아파트",
+    "deposit": 13770000,
+    "rent": 82620
+   },
+   "tier": 2,
+   "cities": [
+    "하남"
+   ],
+   "youth": true,
+   "tags": [],
+   "uid": "lh:2015122300021199",
+   "also": [
+    {
+     "uid": "myhome:21676",
+     "source": "myhome",
+     "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21676&houseSn=5"
+    }
+   ],
+   "stale": false,
+   "first_seen": "2026-12-16T00:39+09:00"
+  },
+  {
    "source": "gh",
    "source_id": "6f8de6cd0c273bbf",
    "title": "e편한세상초지역센트럴포레(59형) 장기전세주택 예비입주자 모집",
@@ -1017,7 +1053,7 @@
    "agency": "LH",
    "type": "국민임대",
    "region": "경기도",
-   "status": "공고중",
+   "status": "접수마감",
    "posted": "2026-12-11",
    "apply_start": "2026-12-15",
    "apply_end": "2026-12-16",
@@ -1214,7 +1250,7 @@
    "agency": "GH",
    "type": "공공임대",
    "region": "김포시",
-   "status": "접수중",
+   "status": "접수마감",
    "posted": "2026-12-07",
    "apply_start": null,
    "apply_end": "2026-12-15",
@@ -1293,10 +1329,10 @@
    "agency": "LH",
    "type": "국민임대",
    "region": "경기도",
-   "status": "정정공고중",
+   "status": "접수마감",
    "posted": "2026-12-04",
    "apply_start": null,
-   "apply_end": "2026-12-16",
+   "apply_end": "2026-12-15",
    "extra": {
     "upp_type": "임대주택"
    },
@@ -2257,6 +2293,44 @@
   },
   {
    "source": "lh",
+   "source_id": "2015122300021213",
+   "title": "장애인 자립특화형 주택 여기가 입주자 모집공고(경기도 김포시)",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021213&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "agency": "LH",
+   "type": "매입임대",
+   "region": "전국",
+   "status": "공고중",
+   "posted": "2026-12-15",
+   "apply_start": "2026-12-23",
+   "apply_end": "2026-12-28",
+   "extra": {
+    "upp_type": "주거복지",
+    "address": "",
+    "house_type": "다가구주택",
+    "deposit": 0,
+    "rent": 0
+   },
+   "tier": 3,
+   "cities": [
+    "김포"
+   ],
+   "youth": false,
+   "tags": [
+    "청년 대상 아님"
+   ],
+   "uid": "lh:2015122300021213",
+   "also": [
+    {
+     "uid": "myhome:21672",
+     "source": "myhome",
+     "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21672"
+    }
+   ],
+   "stale": false,
+   "first_seen": "2026-12-16T00:39+09:00"
+  },
+  {
+   "source": "lh",
    "source_id": "2015122300021134",
    "title": "[정정공고][경기북부] 2026년 3차 신혼·신생아 매입임대Ⅰ예비입주자 모집 공고",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021134&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
@@ -2554,6 +2628,348 @@
    "also": [],
    "stale": false,
    "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "lh",
+   "source_id": "2015122300021219",
+   "title": "양산시 행복주택 입주자격완화 예비입주자 모집공고(2026.12.15.공고)",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021219&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+   "agency": "LH",
+   "type": "행복주택",
+   "region": "경상남도",
+   "status": "공고중",
+   "posted": "2026-12-15",
+   "apply_start": "2026-12-28",
+   "apply_end": "2026-12-29",
+   "extra": {
+    "upp_type": "임대주택",
+    "address": "경상남도 양산시 동면 내송큰들로 94 ",
+    "house_type": "아파트",
+    "deposit": 16720000,
+    "rent": 84430
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "lh:2015122300021219",
+   "also": [
+    {
+     "uid": "myhome:21679",
+     "source": "myhome",
+     "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21679&houseSn=3"
+    }
+   ],
+   "stale": false,
+   "first_seen": "2026-12-16T00:39+09:00"
+  },
+  {
+   "source": "lh",
+   "source_id": "2015122300021205",
+   "title": "경북서부권 구미시, 김천시, 의성군 행복주택 예비입주자 모집",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021205&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+   "agency": "LH",
+   "type": "행복주택",
+   "region": "경상북도",
+   "status": "공고중",
+   "posted": "2026-12-15",
+   "apply_start": "2027-01-05",
+   "apply_end": "2027-01-08",
+   "extra": {
+    "upp_type": "임대주택",
+    "address": "경상북도 구미시 박정희로 491 ",
+    "house_type": "아파트",
+    "deposit": 19244000,
+    "rent": 88200
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "lh:2015122300021205",
+   "also": [
+    {
+     "uid": "myhome:21677",
+     "source": "myhome",
+     "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21677&houseSn=6"
+    }
+   ],
+   "stale": false,
+   "first_seen": "2026-12-16T00:39+09:00"
+  },
+  {
+   "source": "lh",
+   "source_id": "2015122300021211",
+   "title": "장성삼계 행복주택 예비입주자 모집(2026.12.15)",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021211&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+   "agency": "LH",
+   "type": "행복주택",
+   "region": "전남광주통합특별시",
+   "status": "공고중",
+   "posted": "2026-12-15",
+   "apply_start": "2026-12-29",
+   "apply_end": "2026-12-30",
+   "extra": {
+    "upp_type": "임대주택",
+    "address": "전남광주통합특별시 장성군 삼계면 영장로 1589 ",
+    "house_type": "아파트",
+    "deposit": 8428000,
+    "rent": 50570
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "lh:2015122300021211",
+   "also": [
+    {
+     "uid": "myhome:21674",
+     "source": "myhome",
+     "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21674&houseSn=1"
+    }
+   ],
+   "stale": false,
+   "first_seen": "2026-12-16T00:39+09:00"
+  },
+  {
+   "source": "lh",
+   "source_id": "2015122300021210",
+   "title": "광주첨단 H-1BL 행복주택 예비입주자 모집(2026.12.15.공고)",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021210&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+   "agency": "LH",
+   "type": "행복주택",
+   "region": "전남광주통합특별시",
+   "status": "공고중",
+   "posted": "2026-12-15",
+   "apply_start": "2026-12-29",
+   "apply_end": "2026-12-30",
+   "extra": {
+    "upp_type": "임대주택",
+    "address": "전남광주통합특별시 광산구 첨단중앙로152번길 6-8 ",
+    "house_type": "아파트",
+    "deposit": 24768000,
+    "rent": 134160
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "lh:2015122300021210",
+   "also": [
+    {
+     "uid": "myhome:21675",
+     "source": "myhome",
+     "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21675&houseSn=1"
+    }
+   ],
+   "stale": false,
+   "first_seen": "2026-12-16T00:39+09:00"
+  },
+  {
+   "source": "lh",
+   "source_id": "2015122300021185",
+   "title": "원주태장8 행복주택 예비입주자 모집",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021185&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+   "agency": "LH",
+   "type": "행복주택",
+   "region": "강원특별자치도",
+   "status": "공고중",
+   "posted": "2026-12-15",
+   "apply_start": "2026-12-29",
+   "apply_end": "2026-12-30",
+   "extra": {
+    "upp_type": "임대주택",
+    "address": "강원특별자치도 원주시 소일마을2길 60 ",
+    "house_type": "아파트",
+    "deposit": 14586000,
+    "rent": 76570
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "lh:2015122300021185",
+   "also": [
+    {
+     "uid": "myhome:21669",
+     "source": "myhome",
+     "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21669&houseSn=1"
+    }
+   ],
+   "stale": false,
+   "first_seen": "2026-12-16T00:39+09:00"
+  },
+  {
+   "source": "lh",
+   "source_id": "2015122300021212",
+   "title": "[충북지역본부]청년 매입임대주택 예비입주자 모집 공고(261215)",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021212&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "agency": "LH",
+   "type": "매입임대",
+   "region": "충청북도",
+   "status": "공고중",
+   "posted": "2026-12-15",
+   "apply_start": "2026-12-28",
+   "apply_end": "2026-12-30",
+   "extra": {
+    "upp_type": "주거복지",
+    "address": "",
+    "house_type": "다가구주택",
+    "deposit": 0,
+    "rent": 0
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "청년",
+    "관심지역 밖"
+   ],
+   "uid": "lh:2015122300021212",
+   "also": [
+    {
+     "uid": "myhome:21671",
+     "source": "myhome",
+     "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21671"
+    }
+   ],
+   "stale": false,
+   "first_seen": "2026-12-16T00:39+09:00"
+  },
+  {
+   "source": "lh",
+   "source_id": "2015122300021204",
+   "title": "[충북지역본부]신혼·신생아 매입임대주택Ⅱ(전세형) 예비입주자 모집공고(261215)",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021204&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "agency": "LH",
+   "type": "매입임대",
+   "region": "충청북도",
+   "status": "공고중",
+   "posted": "2026-12-15",
+   "apply_start": "2026-12-28",
+   "apply_end": "2026-12-30",
+   "extra": {
+    "upp_type": "주거복지",
+    "address": "",
+    "house_type": "다가구주택",
+    "deposit": 0,
+    "rent": 0
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": false,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "lh:2015122300021204",
+   "also": [
+    {
+     "uid": "myhome:21670",
+     "source": "myhome",
+     "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21670"
+    },
+    {
+     "uid": "myhome:21668",
+     "source": "myhome",
+     "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21668"
+    }
+   ],
+   "stale": false,
+   "first_seen": "2026-12-16T00:39+09:00"
+  },
+  {
+   "source": "lh",
+   "source_id": "2015122300021202",
+   "title": "[충북지역본부]신혼·신생아 매입임대주택Ⅰ 예비입주자 모집공고(261215)",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021202&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "agency": "LH",
+   "type": "매입임대",
+   "region": "충청북도",
+   "status": "공고중",
+   "posted": "2026-12-15",
+   "apply_start": null,
+   "apply_end": "2026-12-30",
+   "extra": {
+    "upp_type": "주거복지"
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": false,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "lh:2015122300021202",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-16T00:39+09:00"
+  },
+  {
+   "source": "myhome",
+   "source_id": "21678",
+   "title": "양산시 사송A1 및 사송A2 예비입주자 모집공고(2026.12.15.공고)",
+   "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21678&houseSn=2",
+   "agency": "LH",
+   "type": "행복주택",
+   "region": "경상남도 양산시",
+   "status": "일반공고",
+   "posted": "2026-12-15",
+   "apply_start": "2026-12-28",
+   "apply_end": "2026-12-29",
+   "extra": {
+    "address": "경상남도 양산시 동면 외송로 49 ",
+    "house_type": "아파트",
+    "deposit": 59200000,
+    "rent": 298960
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "myhome:21678",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-16T00:39+09:00"
+  },
+  {
+   "source": "myhome",
+   "source_id": "21673",
+   "title": "광주선운2 신혼희망타운 A-1블록 행복주택(주거약자용) 입주자격완화 예비입주자 모집",
+   "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21673&houseSn=1",
+   "agency": "LH",
+   "type": "행복주택",
+   "region": "전남광주통합특별시 광산구",
+   "status": "일반공고",
+   "posted": "2026-12-15",
+   "apply_start": "2026-12-28",
+   "apply_end": "2026-12-29",
+   "extra": {
+    "address": "전남광주통합특별시 광산구 선암1로 43 ",
+    "house_type": "아파트",
+    "deposit": 67400000,
+    "rent": 342610
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": false,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "myhome:21673",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-16T00:39+09:00"
   },
   {
    "source": "lh",
@@ -3018,16 +3434,12 @@
    "agency": "LH",
    "type": "영구임대",
    "region": "전북특별자치도",
-   "status": "공고중",
+   "status": "접수마감",
    "posted": "2026-12-04",
-   "apply_start": "2026-12-15",
+   "apply_start": null,
    "apply_end": "2026-12-15",
    "extra": {
-    "upp_type": "임대주택",
-    "address": "전북특별자치도 군산시 문화로 36 ",
-    "house_type": "아파트",
-    "deposit": 2404000,
-    "rent": 47860
+    "upp_type": "임대주택"
    },
    "tier": 4,
    "cities": [],
@@ -3036,13 +3448,7 @@
     "관심지역 밖"
    ],
    "uid": "lh:2015122300021155",
-   "also": [
-    {
-     "uid": "myhome:21639",
-     "source": "myhome",
-     "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21639&houseSn=1"
-    }
-   ],
+   "also": [],
    "stale": false,
    "first_seen": "2026-12-12T01:23+09:00"
   },
@@ -3334,16 +3740,12 @@
    "agency": "LH",
    "type": "행복주택",
    "region": "서울특별시",
-   "status": "접수중",
+   "status": "접수마감",
    "posted": "2026-11-30",
-   "apply_start": "2026-12-14",
+   "apply_start": null,
    "apply_end": "2026-12-15",
    "extra": {
-    "upp_type": "임대주택",
-    "address": "서울특별시 동대문구 장안벚꽃로 317 ",
-    "house_type": "아파트",
-    "deposit": 36040000,
-    "rent": 150160
+    "upp_type": "임대주택"
    },
    "tier": 4,
    "cities": [],
@@ -3352,13 +3754,7 @@
     "관심지역 밖"
    ],
    "uid": "lh:2015122300021145",
-   "also": [
-    {
-     "uid": "myhome:21628",
-     "source": "myhome",
-     "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21628&houseSn=2"
-    }
-   ],
+   "also": [],
    "stale": false,
    "first_seen": "2026-12-12T01:23+09:00"
   },
@@ -4049,32 +4445,6 @@
   },
   {
    "source": "lh",
-   "source_id": "2015122300021115",
-   "title": "[정정공고][정정공고] 아산 · 천안지역 국민임대주택 자격완화 예비입주자 모집(2026.11.16.)",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021115&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-   "agency": "LH",
-   "type": "국민임대",
-   "region": "충청남도",
-   "status": "접수마감",
-   "posted": "2026-11-18",
-   "apply_start": null,
-   "apply_end": "2026-12-02",
-   "extra": {
-    "upp_type": "임대주택"
-   },
-   "tier": 4,
-   "cities": [],
-   "youth": true,
-   "tags": [
-    "관심지역 밖"
-   ],
-   "uid": "lh:2015122300021115",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "lh",
    "source_id": "2015122300021103",
    "title": "대구금호5 국민임대주택 입주자격 완화 동호지정 입주자모집",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021103&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
@@ -4095,6 +4465,32 @@
     "관심지역 밖"
    ],
    "uid": "lh:2015122300021103",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "lh",
+   "source_id": "2015122300021115",
+   "title": "[정정공고][정정공고] 아산 · 천안지역 국민임대주택 자격완화 예비입주자 모집(2026.11.16.)",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021115&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+   "agency": "LH",
+   "type": "국민임대",
+   "region": "충청남도",
+   "status": "접수마감",
+   "posted": "2026-11-18",
+   "apply_start": null,
+   "apply_end": "2026-12-02",
+   "extra": {
+    "upp_type": "임대주택"
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "lh:2015122300021115",
    "also": [],
    "stale": false,
    "first_seen": "2026-12-12T01:23+09:00"
@@ -4388,32 +4784,6 @@
   },
   {
    "source": "lh",
-   "source_id": "2015122300021008",
-   "title": "경북서부지역(구미시, 김천시, 의성군) 국민임대 예비입주자 모집",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021008&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-   "agency": "LH",
-   "type": "국민임대",
-   "region": "경상북도",
-   "status": "접수마감",
-   "posted": "2026-11-16",
-   "apply_start": null,
-   "apply_end": "2026-12-03",
-   "extra": {
-    "upp_type": "임대주택"
-   },
-   "tier": 4,
-   "cities": [],
-   "youth": true,
-   "tags": [
-    "관심지역 밖"
-   ],
-   "uid": "lh:2015122300021008",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "lh",
    "source_id": "2015122300021089",
    "title": "('26.11.16.) 고창무장, 고창황산, 김제검산3, 김제교동, 김제대검산, 순창경천, 순창풍산, 정읍농소 국민임대 예비자 모집 공고",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021089&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
@@ -4434,6 +4804,32 @@
     "관심지역 밖"
    ],
    "uid": "lh:2015122300021089",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "lh",
+   "source_id": "2015122300021008",
+   "title": "경북서부지역(구미시, 김천시, 의성군) 국민임대 예비입주자 모집",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021008&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+   "agency": "LH",
+   "type": "국민임대",
+   "region": "경상북도",
+   "status": "접수마감",
+   "posted": "2026-11-16",
+   "apply_start": null,
+   "apply_end": "2026-12-03",
+   "extra": {
+    "upp_type": "임대주택"
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "lh:2015122300021008",
    "also": [],
    "stale": false,
    "first_seen": "2026-12-12T01:23+09:00"
@@ -4512,32 +4908,6 @@
     "관심지역 밖"
    ],
    "uid": "lh:2015122300021034",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "lh",
-   "source_id": "2015122300021003",
-   "title": "정읍상동2.3 국민임대주택 예비입주자 모집 공고",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021003&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-   "agency": "LH",
-   "type": "국민임대",
-   "region": "전북특별자치도",
-   "status": "접수마감",
-   "posted": "2026-11-16",
-   "apply_start": null,
-   "apply_end": "2026-12-01",
-   "extra": {
-    "upp_type": "임대주택"
-   },
-   "tier": 4,
-   "cities": [],
-   "youth": true,
-   "tags": [
-    "관심지역 밖"
-   ],
-   "uid": "lh:2015122300021003",
    "also": [],
    "stale": false,
    "first_seen": "2026-12-12T01:23+09:00"
@@ -4902,6 +5272,32 @@
     "관심지역 밖"
    ],
    "uid": "lh:2015122300021036",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "lh",
+   "source_id": "2015122300021003",
+   "title": "정읍상동2.3 국민임대주택 예비입주자 모집 공고",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021003&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+   "agency": "LH",
+   "type": "국민임대",
+   "region": "전북특별자치도",
+   "status": "접수마감",
+   "posted": "2026-11-16",
+   "apply_start": null,
+   "apply_end": "2026-12-01",
+   "extra": {
+    "upp_type": "임대주택"
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "lh:2015122300021003",
    "also": [],
    "stale": false,
    "first_seen": "2026-12-12T01:23+09:00"
@@ -6453,32 +6849,6 @@
   },
   {
    "source": "lh",
-   "source_id": "2015122300020966",
-   "title": "광주우산3 영구임대주택 예비입주자 모집 공고(모집공고일: 2026.10.27)",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020966&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
-   "agency": "LH",
-   "type": "영구임대",
-   "region": "전남광주통합특별시",
-   "status": "접수마감",
-   "posted": "2026-10-27",
-   "apply_start": null,
-   "apply_end": "2026-11-13",
-   "extra": {
-    "upp_type": "임대주택"
-   },
-   "tier": 4,
-   "cities": [],
-   "youth": false,
-   "tags": [
-    "관심지역 밖"
-   ],
-   "uid": "lh:2015122300020966",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "lh",
    "source_id": "2015122300020969",
    "title": "광주두암2 영구임대주택 예비입주자 모집공고(모집공고일:2026.10.27)",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020969&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
@@ -6551,6 +6921,32 @@
     "관심지역 밖"
    ],
    "uid": "lh:2015122300020967",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "lh",
+   "source_id": "2015122300020966",
+   "title": "광주우산3 영구임대주택 예비입주자 모집 공고(모집공고일: 2026.10.27)",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020966&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
+   "agency": "LH",
+   "type": "영구임대",
+   "region": "전남광주통합특별시",
+   "status": "접수마감",
+   "posted": "2026-10-27",
+   "apply_start": null,
+   "apply_end": "2026-11-13",
+   "extra": {
+    "upp_type": "임대주택"
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": false,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "lh:2015122300020966",
    "also": [],
    "stale": false,
    "first_seen": "2026-12-12T01:23+09:00"
@@ -7202,266 +7598,6 @@
     "임대 외"
    ],
    "uid": "lh:2015122300020922",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "lh",
-   "source_id": "2015122300020920",
-   "title": "[정정공고]2026.10.15. 의령동동 행복주택 예비입주자 정례모집_공급대상확대 및 입주자격완화",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020920&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
-   "agency": "LH",
-   "type": "행복주택",
-   "region": "경상남도",
-   "status": "접수마감",
-   "posted": "2026-10-15",
-   "apply_start": null,
-   "apply_end": "2026-10-28",
-   "extra": {
-    "upp_type": "임대주택"
-   },
-   "tier": 4,
-   "cities": [],
-   "youth": true,
-   "tags": [
-    "관심지역 밖"
-   ],
-   "uid": "lh:2015122300020920",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "lh",
-   "source_id": "2015122300020909",
-   "title": "양산시 행복주택 입주자격완화 예비입주자 모집공고(2026.10.15.공고)",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020909&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
-   "agency": "LH",
-   "type": "행복주택",
-   "region": "경상남도",
-   "status": "접수마감",
-   "posted": "2026-10-15",
-   "apply_start": null,
-   "apply_end": "2026-10-27",
-   "extra": {
-    "upp_type": "임대주택"
-   },
-   "tier": 4,
-   "cities": [],
-   "youth": true,
-   "tags": [
-    "관심지역 밖"
-   ],
-   "uid": "lh:2015122300020909",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "lh",
-   "source_id": "2015122300020912",
-   "title": "부산모라 1블록 통합공공임대 입주자 최초모집('26.10.15 공고)",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020912&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026",
-   "agency": "LH",
-   "type": "통합공공임대",
-   "region": "부산광역시",
-   "status": "접수마감",
-   "posted": "2026-10-15",
-   "apply_start": null,
-   "apply_end": "2026-10-30",
-   "extra": {
-    "upp_type": "임대주택"
-   },
-   "tier": 4,
-   "cities": [],
-   "youth": true,
-   "tags": [
-    "관심지역 밖"
-   ],
-   "uid": "lh:2015122300020912",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "lh",
-   "source_id": "2015122300020919",
-   "title": "광주첨단 H-1,2,3BL 행복주택 예비입주자 모집(2026.10.15.공고)",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020919&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
-   "agency": "LH",
-   "type": "행복주택",
-   "region": "전남광주통합특별시",
-   "status": "접수마감",
-   "posted": "2026-10-15",
-   "apply_start": null,
-   "apply_end": "2026-10-27",
-   "extra": {
-    "upp_type": "임대주택"
-   },
-   "tier": 4,
-   "cities": [],
-   "youth": true,
-   "tags": [
-    "관심지역 밖"
-   ],
-   "uid": "lh:2015122300020919",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "lh",
-   "source_id": "2015122300020911",
-   "title": "2026.10.15. 창원시 행복주택 예비입주자 모집공고(창원노산,창원석동,창원가포1)",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020911&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
-   "agency": "LH",
-   "type": "행복주택",
-   "region": "경상남도",
-   "status": "접수마감",
-   "posted": "2026-10-15",
-   "apply_start": null,
-   "apply_end": "2026-10-27",
-   "extra": {
-    "upp_type": "임대주택"
-   },
-   "tier": 4,
-   "cities": [],
-   "youth": true,
-   "tags": [
-    "관심지역 밖"
-   ],
-   "uid": "lh:2015122300020911",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "lh",
-   "source_id": "2015122300020910",
-   "title": "2026.10.15. 의령동동 행복주택 예비입주자 정례모집_공급대상확대 및 입주자격완화",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020910&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
-   "agency": "LH",
-   "type": "행복주택",
-   "region": "경상남도",
-   "status": "접수마감",
-   "posted": "2026-10-15",
-   "apply_start": null,
-   "apply_end": "2026-10-28",
-   "extra": {
-    "upp_type": "임대주택"
-   },
-   "tier": 4,
-   "cities": [],
-   "youth": true,
-   "tags": [
-    "관심지역 밖"
-   ],
-   "uid": "lh:2015122300020910",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "lh",
-   "source_id": "2015122300020888",
-   "title": "천안 아산시 행복주택 자격완화 예비입주자 모집 (26.10.15)",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020888&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
-   "agency": "LH",
-   "type": "행복주택",
-   "region": "충청남도",
-   "status": "접수마감",
-   "posted": "2026-10-15",
-   "apply_start": null,
-   "apply_end": "2026-10-28",
-   "extra": {
-    "upp_type": "임대주택"
-   },
-   "tier": 4,
-   "cities": [],
-   "youth": true,
-   "tags": [
-    "관심지역 밖"
-   ],
-   "uid": "lh:2015122300020888",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "lh",
-   "source_id": "2015122300020887",
-   "title": "광주우산·영광단주 행복주택 입주자격완화 예비입주자 모집",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020887&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
-   "agency": "LH",
-   "type": "행복주택",
-   "region": "전남광주통합특별시",
-   "status": "접수마감",
-   "posted": "2026-10-15",
-   "apply_start": null,
-   "apply_end": "2026-10-27",
-   "extra": {
-    "upp_type": "임대주택"
-   },
-   "tier": 4,
-   "cities": [],
-   "youth": true,
-   "tags": [
-    "관심지역 밖"
-   ],
-   "uid": "lh:2015122300020887",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "lh",
-   "source_id": "2015122300020902",
-   "title": "[경남지역본부]26년 4차 비분양전환형 든든전세주택 입주자 모집 공고",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020902&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-   "agency": "LH",
-   "type": "매입임대",
-   "region": "경상남도",
-   "status": "접수마감",
-   "posted": "2026-10-15",
-   "apply_start": null,
-   "apply_end": "2026-10-28",
-   "extra": {
-    "upp_type": "주거복지"
-   },
-   "tier": 4,
-   "cities": [],
-   "youth": true,
-   "tags": [
-    "임대 외"
-   ],
-   "uid": "lh:2015122300020902",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "lh",
-   "source_id": "2015122300020901",
-   "title": "[경남지역본부]26년 4차 분양전환형 든든전세주택 예비입주자 모집 공고(모집권역 완화)",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020901&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-   "agency": "LH",
-   "type": "매입임대",
-   "region": "경상남도",
-   "status": "접수마감",
-   "posted": "2026-10-15",
-   "apply_start": null,
-   "apply_end": "2026-10-28",
-   "extra": {
-    "upp_type": "주거복지"
-   },
-   "tier": 4,
-   "cities": [],
-   "youth": true,
-   "tags": [
-    "임대 외"
-   ],
-   "uid": "lh:2015122300020901",
    "also": [],
    "stale": false,
    "first_seen": "2026-12-12T01:23+09:00"
@@ -8331,7 +8467,7 @@
    "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=19834",
    "agency": "LH",
    "type": "전세임대",
-   "region": "전남광주통합특별시",
+   "region": "충청북도",
    "status": "일반공고",
    "posted": "2026-03-24",
    "apply_start": "2026-03-24",
@@ -8360,7 +8496,7 @@
    "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=19833",
    "agency": "LH",
    "type": "전세임대",
-   "region": "전북특별자치도",
+   "region": "경상북도",
    "status": "일반공고",
    "posted": "2026-03-24",
    "apply_start": "2026-03-24",
@@ -8389,7 +8525,7 @@
    "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=19832",
    "agency": "LH",
    "type": "전세임대",
-   "region": "세종특별자치시",
+   "region": "경상남도",
    "status": "일반공고",
    "posted": "2026-03-24",
    "apply_start": "2026-03-24",
@@ -8556,7 +8692,7 @@
    "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=19631",
    "agency": "LH",
    "type": "전세임대",
-   "region": "강원특별자치도",
+   "region": "대구광역시",
    "status": "일반공고",
    "posted": "2026-02-24",
    "apply_start": "2026-02-24",
