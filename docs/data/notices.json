@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T07:08+09:00",
+ "updated_at": "2026-12-19T09:54+09:00",
  "tiers": {
   "1": "즉시",
   "2": "요약",
@@ -16,20 +16,22 @@
  ],
  "health": {
   "LH": {
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_ok": "2026-12-19T07:07+09:00",
    "last_count": 219,
-   "last_error": null
+   "last_error": "SourceError: https://apis.data.go.kr/B552555/lhLeaseNoticeInfo1/lhLeaseNoticeInfo1 연결 실패: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B552555/lhLeaseNoticeInfo1/lhLeaseNoticeInfo1?serviceKey=a8adc4d53cc5a3484ec4bf06d063b3113ed8264a514cdc692602fa784f5ccb89&P",
+   "last_fail": "2026-12-19T09:53+09:00"
   },
   "마이홈": {
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_ok": "2026-12-19T07:07+09:00",
    "last_count": 67,
-   "last_error": null
+   "last_error": "SourceError: https://apis.data.go.kr/1613000/HWSPR02/rsdtRcritNtcList 연결 실패: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1613000/HWSPR02/rsdtRcritNtcList?serviceKey=a8adc4d53cc5a3484ec4bf06d063b3113ed8264a514cdc692602fa784f5ccb89&pageNo=1&numOfRows=100&_typ",
+   "last_fail": "2026-12-19T09:54+09:00"
   },
   "GH": {
    "fail_streak": 0,
-   "last_ok": "2026-12-19T07:08+09:00",
+   "last_ok": "2026-12-19T09:54+09:00",
    "last_count": 32,
    "last_error": null,
    "last_fail": "2026-12-18T21:59+09:00"
@@ -38,7 +40,7 @@
    "fail_streak": 0,
    "last_error": null,
    "last_fail": "2026-12-12T01:23+09:00",
-   "last_ok": "2026-12-19T07:08+09:00",
+   "last_ok": "2026-12-19T09:54+09:00",
    "last_count": 52
   }
  },
@@ -74,7 +76,7 @@
      "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21640"
     }
    ],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -127,7 +129,7 @@
    "tags": [],
    "uid": "lh:2015122300021149",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -153,33 +155,7 @@
    "tags": [],
    "uid": "lh:2015122300021146",
    "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "lh",
-   "source_id": "2015122300021130",
-   "title": "수원시지역 호매실21단지, 고등2단지 행복주택 입주자격완화[선계약 후검증] 입주자 모집(2026.11.23)",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021130&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
-   "agency": "LH",
-   "type": "행복주택",
-   "region": "경기도",
-   "status": "접수마감",
-   "posted": "2026-11-23",
-   "apply_start": null,
-   "apply_end": "2026-12-04",
-   "extra": {
-    "upp_type": "임대주택"
-   },
-   "tier": 1,
-   "cities": [
-    "수원"
-   ],
-   "youth": true,
-   "tags": [],
-   "uid": "lh:2015122300021130",
-   "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -211,6 +187,32 @@
   },
   {
    "source": "lh",
+   "source_id": "2015122300021130",
+   "title": "수원시지역 호매실21단지, 고등2단지 행복주택 입주자격완화[선계약 후검증] 입주자 모집(2026.11.23)",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021130&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+   "agency": "LH",
+   "type": "행복주택",
+   "region": "경기도",
+   "status": "접수마감",
+   "posted": "2026-11-23",
+   "apply_start": null,
+   "apply_end": "2026-12-04",
+   "extra": {
+    "upp_type": "임대주택"
+   },
+   "tier": 1,
+   "cities": [
+    "수원"
+   ],
+   "youth": true,
+   "tags": [],
+   "uid": "lh:2015122300021130",
+   "also": [],
+   "stale": true,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "lh",
    "source_id": "2015122300021119",
    "title": "[정정공고]수원당수 1, 2단지 행복주택 입주자격완화 동호지정 입주자 모집[선계약/후검증]('26.11.18.)",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021119&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
@@ -232,7 +234,7 @@
    "tags": [],
    "uid": "lh:2015122300021119",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -258,7 +260,7 @@
    "tags": [],
    "uid": "lh:2015122300021108",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -284,7 +286,7 @@
    "tags": [],
    "uid": "lh:0000061209",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -310,7 +312,7 @@
    "tags": [],
    "uid": "lh:2015122300020958",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -928,7 +930,7 @@
    "tags": [],
    "uid": "lh:2015122300021230",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-18T21:59+09:00"
   },
   {
@@ -974,7 +976,8 @@
      "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21661&houseSn=2"
     }
    ],
-   "stale": false
+   "stale": true,
+   "first_seen": null
   },
   {
    "source": "lh",
@@ -1009,7 +1012,7 @@
      "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21676&houseSn=5"
     }
    ],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-16T00:39+09:00"
   },
   {
@@ -1139,7 +1142,7 @@
    "tags": [],
    "uid": "lh:2015122300021201",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -1232,7 +1235,7 @@
      "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21648&houseSn=9"
     }
    ],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -1258,7 +1261,7 @@
    ],
    "uid": "lh:2015122300021154",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -1296,7 +1299,7 @@
      "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21657"
     }
    ],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -1348,7 +1351,7 @@
    "tags": [],
    "uid": "lh:2015122300021172",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -1401,7 +1404,7 @@
    "tags": [],
    "uid": "lh:2015122300021161",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -1432,7 +1435,7 @@
    ],
    "uid": "myhome:21629",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -1484,7 +1487,7 @@
    "tags": [],
    "uid": "lh:2015122300021124",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -1510,7 +1513,7 @@
    "tags": [],
    "uid": "lh:0000061212",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -1536,7 +1539,7 @@
    "tags": [],
    "uid": "lh:0000061210",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -1666,112 +1669,7 @@
    "tags": [],
    "uid": "lh:0000061206",
    "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "lh",
-   "source_id": "0000061201",
-   "title": "평택시.안성시 지역 10년 공공임대주택[리츠] 예비입주자 모집공고(2026.11.05)",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061201&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026",
-   "agency": "LH",
-   "type": "공공임대",
-   "region": "경기도",
-   "status": "접수마감",
-   "posted": "2026-11-05",
-   "apply_start": null,
-   "apply_end": "2026-11-16",
-   "extra": {
-    "upp_type": "임대주택"
-   },
-   "tier": 2,
-   "cities": [
-    "평택",
-    "안성"
-   ],
-   "youth": true,
-   "tags": [],
-   "uid": "lh:0000061201",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "lh",
-   "source_id": "2015122300020973",
-   "title": "평택시 평택송화 국민임대 예비입주자 모집공고(2026.11.05)",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020973&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-   "agency": "LH",
-   "type": "국민임대",
-   "region": "경기도",
-   "status": "접수마감",
-   "posted": "2026-11-05",
-   "apply_start": null,
-   "apply_end": "2026-11-27",
-   "extra": {
-    "upp_type": "임대주택"
-   },
-   "tier": 2,
-   "cities": [
-    "평택"
-   ],
-   "youth": true,
-   "tags": [],
-   "uid": "lh:2015122300020973",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "lh",
-   "source_id": "2015122300020996",
-   "title": "연천전곡1단지 국민임대주택 예비입주자 모집공고(2026.11.05.)",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020996&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-   "agency": "LH",
-   "type": "국민임대",
-   "region": "경기도",
-   "status": "접수마감",
-   "posted": "2026-11-05",
-   "apply_start": null,
-   "apply_end": "2026-11-17",
-   "extra": {
-    "upp_type": "임대주택"
-   },
-   "tier": 2,
-   "cities": [
-    "연천"
-   ],
-   "youth": true,
-   "tags": [],
-   "uid": "lh:2015122300020996",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "lh",
-   "source_id": "2015122300021004",
-   "title": "파주시 중소기업체 기관공급(행복주택)",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021004&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
-   "agency": "LH",
-   "type": "행복주택",
-   "region": "경기도",
-   "status": "접수마감",
-   "posted": "2026-11-05",
-   "apply_start": null,
-   "apply_end": "2026-11-17",
-   "extra": {
-    "upp_type": "임대주택"
-   },
-   "tier": 2,
-   "cities": [
-    "파주"
-   ],
-   "youth": true,
-   "tags": [],
-   "uid": "lh:2015122300021004",
-   "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -1803,6 +1701,111 @@
   },
   {
    "source": "lh",
+   "source_id": "0000061201",
+   "title": "평택시.안성시 지역 10년 공공임대주택[리츠] 예비입주자 모집공고(2026.11.05)",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061201&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026",
+   "agency": "LH",
+   "type": "공공임대",
+   "region": "경기도",
+   "status": "접수마감",
+   "posted": "2026-11-05",
+   "apply_start": null,
+   "apply_end": "2026-11-16",
+   "extra": {
+    "upp_type": "임대주택"
+   },
+   "tier": 2,
+   "cities": [
+    "평택",
+    "안성"
+   ],
+   "youth": true,
+   "tags": [],
+   "uid": "lh:0000061201",
+   "also": [],
+   "stale": true,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "lh",
+   "source_id": "2015122300020973",
+   "title": "평택시 평택송화 국민임대 예비입주자 모집공고(2026.11.05)",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020973&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+   "agency": "LH",
+   "type": "국민임대",
+   "region": "경기도",
+   "status": "접수마감",
+   "posted": "2026-11-05",
+   "apply_start": null,
+   "apply_end": "2026-11-27",
+   "extra": {
+    "upp_type": "임대주택"
+   },
+   "tier": 2,
+   "cities": [
+    "평택"
+   ],
+   "youth": true,
+   "tags": [],
+   "uid": "lh:2015122300020973",
+   "also": [],
+   "stale": true,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "lh",
+   "source_id": "2015122300020996",
+   "title": "연천전곡1단지 국민임대주택 예비입주자 모집공고(2026.11.05.)",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020996&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+   "agency": "LH",
+   "type": "국민임대",
+   "region": "경기도",
+   "status": "접수마감",
+   "posted": "2026-11-05",
+   "apply_start": null,
+   "apply_end": "2026-11-17",
+   "extra": {
+    "upp_type": "임대주택"
+   },
+   "tier": 2,
+   "cities": [
+    "연천"
+   ],
+   "youth": true,
+   "tags": [],
+   "uid": "lh:2015122300020996",
+   "also": [],
+   "stale": true,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "lh",
+   "source_id": "2015122300021004",
+   "title": "파주시 중소기업체 기관공급(행복주택)",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021004&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+   "agency": "LH",
+   "type": "행복주택",
+   "region": "경기도",
+   "status": "접수마감",
+   "posted": "2026-11-05",
+   "apply_start": null,
+   "apply_end": "2026-11-17",
+   "extra": {
+    "upp_type": "임대주택"
+   },
+   "tier": 2,
+   "cities": [
+    "파주"
+   ],
+   "youth": true,
+   "tags": [],
+   "uid": "lh:2015122300021004",
+   "also": [],
+   "stale": true,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "lh",
    "source_id": "2015122300020960",
    "title": "과천지식정보타운 S12블록 행복주택 입주자 모집공고",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020960&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
@@ -1824,7 +1827,7 @@
    "tags": [],
    "uid": "lh:2015122300020960",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -1850,7 +1853,7 @@
    "tags": [],
    "uid": "lh:0000061190",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -1876,7 +1879,7 @@
    "tags": [],
    "uid": "lh:2015122300020945",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -1902,7 +1905,7 @@
    "tags": [],
    "uid": "lh:2015122300020931",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -2347,7 +2350,7 @@
    ],
    "uid": "myhome:21681",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-16T17:05+09:00"
   },
   {
@@ -2385,7 +2388,7 @@
      "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21672"
     }
    ],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-16T00:39+09:00"
   },
   {
@@ -2411,7 +2414,7 @@
    ],
    "uid": "lh:2015122300021134",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -2437,7 +2440,7 @@
    ],
    "uid": "lh:2015122300021074",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -2463,7 +2466,7 @@
    ],
    "uid": "lh:2015122300021072",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -2489,7 +2492,7 @@
    ],
    "uid": "lh:2015122300021058",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -2517,7 +2520,7 @@
    ],
    "uid": "lh:2015122300021068",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -2545,7 +2548,7 @@
    ],
    "uid": "lh:2015122300021050",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -2573,7 +2576,7 @@
    ],
    "uid": "lh:2015122300020896",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -2601,7 +2604,7 @@
    ],
    "uid": "lh:2015122300020980",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -2629,7 +2632,7 @@
    ],
    "uid": "lh:2015122300020979",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -2657,7 +2660,7 @@
    ],
    "uid": "lh:2015122300020971",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -2685,7 +2688,7 @@
    ],
    "uid": "lh:2015122300020970",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -2721,7 +2724,7 @@
      "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21689&houseSn=1"
     }
    ],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-18T21:59+09:00"
   },
   {
@@ -2757,7 +2760,7 @@
      "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21688&houseSn=1"
     }
    ],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-18T14:32+09:00"
   },
   {
@@ -2793,7 +2796,7 @@
      "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21687&houseSn=2"
     }
    ],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-18T14:32+09:00"
   },
   {
@@ -2830,7 +2833,7 @@
      "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21685"
     }
    ],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-17T10:54+09:00"
   },
   {
@@ -2871,7 +2874,7 @@
      "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21683"
     }
    ],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-17T10:54+09:00"
   },
   {
@@ -2897,7 +2900,7 @@
    ],
    "uid": "lh:2015122300021217",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-17T10:54+09:00"
   },
   {
@@ -2934,7 +2937,7 @@
      "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21686"
     }
    ],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-17T10:54+09:00"
   },
   {
@@ -2970,7 +2973,7 @@
      "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21682&houseSn=1"
     }
    ],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-16T17:05+09:00"
   },
   {
@@ -3006,7 +3009,7 @@
      "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21679&houseSn=3"
     }
    ],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-16T00:39+09:00"
   },
   {
@@ -3042,7 +3045,7 @@
      "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21677&houseSn=6"
     }
    ],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-16T00:39+09:00"
   },
   {
@@ -3078,7 +3081,7 @@
      "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21674&houseSn=1"
     }
    ],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-16T00:39+09:00"
   },
   {
@@ -3114,7 +3117,7 @@
      "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21675&houseSn=1"
     }
    ],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-16T00:39+09:00"
   },
   {
@@ -3150,7 +3153,7 @@
      "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21669&houseSn=1"
     }
    ],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-16T00:39+09:00"
   },
   {
@@ -3187,7 +3190,7 @@
      "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21671"
     }
    ],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-16T00:39+09:00"
   },
   {
@@ -3228,7 +3231,7 @@
      "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21668"
     }
    ],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-16T00:39+09:00"
   },
   {
@@ -3254,7 +3257,7 @@
    ],
    "uid": "lh:2015122300021202",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-16T00:39+09:00"
   },
   {
@@ -3283,7 +3286,7 @@
    ],
    "uid": "myhome:21678",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-16T00:39+09:00"
   },
   {
@@ -3312,8 +3315,35 @@
    ],
    "uid": "myhome:21673",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-16T00:39+09:00"
+  },
+  {
+   "source": "applyhome",
+   "source_id": "2026850059",
+   "title": "[공공지원민간임대] 부경경마공원역 대방 디에트르 더리버(AP1BL)",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850059&pblancNo=2026850059&houseSecd=03",
+   "agency": "대방건설 주식회사",
+   "type": "공공지원민간임대",
+   "region": "부산광역시 강서구 범방동 2008번지",
+   "status": "",
+   "posted": "2026-12-14",
+   "apply_start": "2026-12-21",
+   "apply_end": "2026-12-22",
+   "extra": {
+    "address": "부산광역시 강서구 범방동 2008번지",
+    "units": 75
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "applyhome:2026850059",
+   "also": [],
+   "stale": false,
+   "first_seen": "2026-12-15T07:51+09:00"
   },
   {
    "source": "lh",
@@ -3348,7 +3378,7 @@
      "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21667&houseSn=1"
     }
    ],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-14T18:40+09:00"
   },
   {
@@ -3384,35 +3414,8 @@
      "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21666&houseSn=1"
     }
    ],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-14T14:09+09:00"
-  },
-  {
-   "source": "applyhome",
-   "source_id": "2026850059",
-   "title": "[공공지원민간임대] 부경경마공원역 대방 디에트르 더리버(AP1BL)",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850059&pblancNo=2026850059&houseSecd=03",
-   "agency": "대방건설 주식회사",
-   "type": "공공지원민간임대",
-   "region": "부산광역시 강서구 범방동 2008번지",
-   "status": "",
-   "posted": "2026-12-14",
-   "apply_start": "2026-12-21",
-   "apply_end": "2026-12-22",
-   "extra": {
-    "address": "부산광역시 강서구 범방동 2008번지",
-    "units": 75
-   },
-   "tier": 4,
-   "cities": [],
-   "youth": true,
-   "tags": [
-    "관심지역 밖"
-   ],
-   "uid": "applyhome:2026850059",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-15T07:51+09:00"
   },
   {
    "source": "lh",
@@ -3437,7 +3440,7 @@
    ],
    "uid": "lh:2015122300021208",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -3473,7 +3476,7 @@
      "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21659&houseSn=1"
     }
    ],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -3515,7 +3518,7 @@
      "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21658"
     }
    ],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -3551,7 +3554,7 @@
      "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21655&houseSn=1"
     }
    ],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -3587,7 +3590,7 @@
      "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21652&houseSn=1"
     }
    ],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -3614,7 +3617,7 @@
    ],
    "uid": "lh:2015122300021183",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -3650,7 +3653,7 @@
      "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21650&houseSn=1"
     }
    ],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -3686,7 +3689,7 @@
      "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21649&houseSn=1"
     }
    ],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -3712,7 +3715,7 @@
    ],
    "uid": "lh:2015122300021182",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -3738,7 +3741,7 @@
    ],
    "uid": "lh:2015122300020605",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -3767,7 +3770,7 @@
    ],
    "uid": "myhome:21653",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -3793,7 +3796,7 @@
    ],
    "uid": "lh:2015122300021155",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -3829,7 +3832,7 @@
      "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21638&houseSn=1"
     }
    ],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -3865,7 +3868,7 @@
      "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21633&houseSn=1"
     }
    ],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -3891,7 +3894,7 @@
    ],
    "uid": "lh:2015122300021165",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -3918,7 +3921,7 @@
    ],
    "uid": "lh:2015122300021160",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -3945,7 +3948,7 @@
    ],
    "uid": "lh:2015122300021163",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -3971,7 +3974,7 @@
    ],
    "uid": "lh:2015122300021157",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -3997,7 +4000,7 @@
    ],
    "uid": "lh:2015122300021156",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -4023,7 +4026,7 @@
    ],
    "uid": "lh:2015122300021162",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -4049,7 +4052,7 @@
    ],
    "uid": "lh:2015122300021145",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -4085,7 +4088,7 @@
      "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21626&houseSn=1"
     }
    ],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -4111,7 +4114,7 @@
    ],
    "uid": "lh:2015122300021147",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -4137,7 +4140,7 @@
    ],
    "uid": "lh:2015122300021148",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -4163,7 +4166,7 @@
    ],
    "uid": "lh:2015122300021133",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -4189,7 +4192,7 @@
    ],
    "uid": "lh:2015122300021136",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -4225,7 +4228,7 @@
      "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21605"
     }
    ],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -4261,7 +4264,7 @@
      "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21604"
     }
    ],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -4287,7 +4290,7 @@
    ],
    "uid": "lh:2015122300021135",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -4313,7 +4316,7 @@
    ],
    "uid": "lh:2015122300021055",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -4339,7 +4342,7 @@
    ],
    "uid": "lh:2015122300021054",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -4365,7 +4368,7 @@
    ],
    "uid": "lh:2015122300021129",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -4391,7 +4394,7 @@
    ],
    "uid": "lh:2015122300021132",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -4427,7 +4430,7 @@
      "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21607&houseSn=1"
     }
    ],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -4453,7 +4456,7 @@
    ],
    "uid": "lh:2015122300021105",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -4479,33 +4482,7 @@
    ],
    "uid": "lh:2015122300021086",
    "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "lh",
-   "source_id": "2015122300021131",
-   "title": "[정정공고]서울삼전,강동천호,LH수서1,LH수서2 행복주택 예비입주자 모집공고",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021131&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
-   "agency": "LH",
-   "type": "행복주택",
-   "region": "서울특별시",
-   "status": "접수마감",
-   "posted": "2026-11-23",
-   "apply_start": null,
-   "apply_end": "2026-12-01",
-   "extra": {
-    "upp_type": "임대주택"
-   },
-   "tier": 4,
-   "cities": [],
-   "youth": true,
-   "tags": [
-    "관심지역 밖"
-   ],
-   "uid": "lh:2015122300021131",
-   "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -4537,6 +4514,32 @@
   },
   {
    "source": "lh",
+   "source_id": "2015122300021131",
+   "title": "[정정공고]서울삼전,강동천호,LH수서1,LH수서2 행복주택 예비입주자 모집공고",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021131&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+   "agency": "LH",
+   "type": "행복주택",
+   "region": "서울특별시",
+   "status": "접수마감",
+   "posted": "2026-11-23",
+   "apply_start": null,
+   "apply_end": "2026-12-01",
+   "extra": {
+    "upp_type": "임대주택"
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "lh:2015122300021131",
+   "also": [],
+   "stale": true,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "lh",
    "source_id": "2015122300020998",
    "title": "부산수영구 고령자형 매입임대주택 예비입주자 모집 공고",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020998&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
@@ -4558,7 +4561,7 @@
    ],
    "uid": "lh:2015122300020998",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -4584,7 +4587,7 @@
    ],
    "uid": "lh:2015122300021121",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -4610,7 +4613,7 @@
    ],
    "uid": "lh:2015122300021117",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -4636,7 +4639,7 @@
    ],
    "uid": "lh:2015122300021099",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -4662,7 +4665,7 @@
    ],
    "uid": "lh:2015122300021098",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -4688,7 +4691,7 @@
    ],
    "uid": "lh:2015122300021109",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -4714,7 +4717,7 @@
    ],
    "uid": "lh:2015122300021118",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -4740,7 +4743,7 @@
    ],
    "uid": "lh:2015122300021103",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -4766,7 +4769,7 @@
    ],
    "uid": "lh:2015122300021115",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -4792,7 +4795,7 @@
    ],
    "uid": "lh:2015122300021111",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -4818,7 +4821,7 @@
    ],
    "uid": "lh:2015122300021110",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -4844,59 +4847,7 @@
    ],
    "uid": "lh:0000061214",
    "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "lh",
-   "source_id": "2015122300021106",
-   "title": "[정정공고]증평군 송산5단지 국민임대주택 자격완화 예비입주자 모집[2026.11.16]",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021106&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-   "agency": "LH",
-   "type": "국민임대",
-   "region": "충청북도",
-   "status": "접수마감",
-   "posted": "2026-11-17",
-   "apply_start": null,
-   "apply_end": "2026-12-01",
-   "extra": {
-    "upp_type": "임대주택"
-   },
-   "tier": 4,
-   "cities": [],
-   "youth": true,
-   "tags": [
-    "관심지역 밖"
-   ],
-   "uid": "lh:2015122300021106",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "lh",
-   "source_id": "2015122300021100",
-   "title": "[정정공고]부산광역시 국민임대주택 예비입주자 정례모집 공고(2026.11.16.)",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021100&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-   "agency": "LH",
-   "type": "국민임대",
-   "region": "부산광역시",
-   "status": "접수마감",
-   "posted": "2026-11-17",
-   "apply_start": null,
-   "apply_end": "2026-12-02",
-   "extra": {
-    "upp_type": "임대주택"
-   },
-   "tier": 4,
-   "cities": [],
-   "youth": true,
-   "tags": [
-    "관심지역 밖"
-   ],
-   "uid": "lh:2015122300021100",
-   "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -4928,6 +4879,58 @@
   },
   {
    "source": "lh",
+   "source_id": "2015122300021106",
+   "title": "[정정공고]증평군 송산5단지 국민임대주택 자격완화 예비입주자 모집[2026.11.16]",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021106&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+   "agency": "LH",
+   "type": "국민임대",
+   "region": "충청북도",
+   "status": "접수마감",
+   "posted": "2026-11-17",
+   "apply_start": null,
+   "apply_end": "2026-12-01",
+   "extra": {
+    "upp_type": "임대주택"
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "lh:2015122300021106",
+   "also": [],
+   "stale": true,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "lh",
+   "source_id": "2015122300021100",
+   "title": "[정정공고]부산광역시 국민임대주택 예비입주자 정례모집 공고(2026.11.16.)",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021100&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+   "agency": "LH",
+   "type": "국민임대",
+   "region": "부산광역시",
+   "status": "접수마감",
+   "posted": "2026-11-17",
+   "apply_start": null,
+   "apply_end": "2026-12-02",
+   "extra": {
+    "upp_type": "임대주택"
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "lh:2015122300021100",
+   "also": [],
+   "stale": true,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "lh",
    "source_id": "2015122300021007",
    "title": "정읍수성1 영구임대주택 입주자격완화 예비입주자 모집 공고",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021007&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
@@ -4949,7 +4952,7 @@
    ],
    "uid": "lh:2015122300021007",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -4975,7 +4978,7 @@
    ],
    "uid": "lh:2015122300021094",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -5001,7 +5004,7 @@
    ],
    "uid": "lh:2015122300021069",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -5027,7 +5030,7 @@
    ],
    "uid": "lh:2015122300021102",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -5053,7 +5056,7 @@
    ],
    "uid": "lh:2015122300021101",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -5079,7 +5082,7 @@
    ],
    "uid": "lh:2015122300021008",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -5105,7 +5108,7 @@
    ],
    "uid": "lh:2015122300021089",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -5131,7 +5134,7 @@
    ],
    "uid": "lh:2015122300021067",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -5157,7 +5160,7 @@
    ],
    "uid": "lh:2015122300021061",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -5183,7 +5186,7 @@
    ],
    "uid": "lh:2015122300021034",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -5209,7 +5212,7 @@
    ],
    "uid": "lh:2015122300021019",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -5235,7 +5238,7 @@
    ],
    "uid": "lh:2015122300021003",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -5261,7 +5264,7 @@
    ],
    "uid": "lh:2015122300021095",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -5287,7 +5290,7 @@
    ],
    "uid": "lh:2015122300021093",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -5313,7 +5316,7 @@
    ],
    "uid": "lh:2015122300021088",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -5339,7 +5342,7 @@
    ],
    "uid": "lh:2015122300021075",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -5365,7 +5368,7 @@
    ],
    "uid": "lh:2015122300021071",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -5391,7 +5394,7 @@
    ],
    "uid": "lh:2015122300021064",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -5417,7 +5420,7 @@
    ],
    "uid": "lh:2015122300021057",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -5443,7 +5446,7 @@
    ],
    "uid": "lh:2015122300021056",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -5469,7 +5472,7 @@
    ],
    "uid": "lh:2015122300021048",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -5495,7 +5498,7 @@
    ],
    "uid": "lh:2015122300021044",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -5521,7 +5524,7 @@
    ],
    "uid": "lh:2015122300021042",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -5547,7 +5550,7 @@
    ],
    "uid": "lh:2015122300021040",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -5573,7 +5576,7 @@
    ],
    "uid": "lh:2015122300021039",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -5599,7 +5602,7 @@
    ],
    "uid": "lh:2015122300021036",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -5625,7 +5628,7 @@
    ],
    "uid": "lh:2015122300021063",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -5651,7 +5654,7 @@
    ],
    "uid": "lh:2015122300021053",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -5677,7 +5680,7 @@
    ],
    "uid": "lh:2015122300021047",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -5703,7 +5706,7 @@
    ],
    "uid": "lh:2015122300021084",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -5729,7 +5732,7 @@
    ],
    "uid": "lh:2015122300021090",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -5755,7 +5758,7 @@
    ],
    "uid": "lh:2015122300021087",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -5781,7 +5784,7 @@
    ],
    "uid": "lh:2015122300021078",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -5807,7 +5810,7 @@
    ],
    "uid": "lh:2015122300021076",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -5833,7 +5836,7 @@
    ],
    "uid": "lh:2015122300021066",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -5859,7 +5862,7 @@
    ],
    "uid": "lh:2015122300021065",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -5885,7 +5888,8 @@
    ],
    "uid": "lh:2015122300021059",
    "also": [],
-   "stale": false
+   "stale": true,
+   "first_seen": null
   },
   {
    "source": "lh",
@@ -5910,7 +5914,7 @@
    ],
    "uid": "lh:2015122300021037",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -5936,7 +5940,8 @@
    ],
    "uid": "lh:2015122300021035",
    "also": [],
-   "stale": false
+   "stale": true,
+   "first_seen": null
   },
   {
    "source": "lh",
@@ -5961,7 +5966,7 @@
    ],
    "uid": "lh:2015122300021020",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -5987,7 +5992,7 @@
    ],
    "uid": "lh:2015122300021070",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -6013,7 +6018,7 @@
    ],
    "uid": "lh:2015122300021077",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -6039,7 +6044,7 @@
    ],
    "uid": "lh:2015122300021012",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -6065,7 +6070,7 @@
    ],
    "uid": "lh:2015122300021060",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -6091,7 +6096,7 @@
    ],
    "uid": "lh:2015122300021041",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -6117,7 +6122,7 @@
    ],
    "uid": "lh:2015122300021049",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -6143,7 +6148,7 @@
    ],
    "uid": "lh:2015122300021051",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -6169,7 +6174,7 @@
    ],
    "uid": "lh:2015122300021029",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -6195,7 +6200,7 @@
    ],
    "uid": "lh:2015122300021018",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -6221,7 +6226,7 @@
    ],
    "uid": "lh:2015122300021052",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -6247,7 +6252,7 @@
    ],
    "uid": "lh:2015122300021032",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -6273,7 +6278,7 @@
    ],
    "uid": "lh:2015122300021033",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -6299,7 +6304,7 @@
    ],
    "uid": "lh:2015122300020997",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -6325,7 +6330,7 @@
    ],
    "uid": "lh:2015122300021045",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -6351,7 +6356,7 @@
    ],
    "uid": "lh:2015122300021030",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -6377,7 +6382,7 @@
    ],
    "uid": "lh:2015122300021011",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -6403,7 +6408,7 @@
    ],
    "uid": "lh:2015122300020975",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -6429,7 +6434,7 @@
    ],
    "uid": "lh:2015122300021031",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -6455,7 +6460,7 @@
    ],
    "uid": "lh:2015122300021022",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -6481,7 +6486,7 @@
    ],
    "uid": "lh:2015122300021026",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -6507,7 +6512,7 @@
    ],
    "uid": "lh:2015122300021025",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -6533,7 +6538,7 @@
    ],
    "uid": "lh:2015122300020987",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -6559,7 +6564,7 @@
    ],
    "uid": "lh:2015122300021024",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -6585,7 +6590,7 @@
    ],
    "uid": "lh:2015122300021017",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -6611,7 +6616,7 @@
    ],
    "uid": "lh:2015122300021005",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -6637,7 +6642,7 @@
    ],
    "uid": "lh:2015122300020995",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -6663,33 +6668,7 @@
    ],
    "uid": "lh:2015122300020974",
    "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "lh",
-   "source_id": "2015122300020962",
-   "title": "공주시(덕성그린시티빌,신한1차) 국민임대 자격완화 입주자 모집공고(26.11.02)",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020962&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-   "agency": "LH",
-   "type": "국민임대",
-   "region": "충청남도",
-   "status": "접수마감",
-   "posted": "2026-11-02",
-   "apply_start": null,
-   "apply_end": "2026-11-18",
-   "extra": {
-    "upp_type": "임대주택"
-   },
-   "tier": 4,
-   "cities": [],
-   "youth": true,
-   "tags": [
-    "관심지역 밖"
-   ],
-   "uid": "lh:2015122300020962",
-   "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -6721,6 +6700,32 @@
   },
   {
    "source": "lh",
+   "source_id": "2015122300020962",
+   "title": "공주시(덕성그린시티빌,신한1차) 국민임대 자격완화 입주자 모집공고(26.11.02)",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020962&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+   "agency": "LH",
+   "type": "국민임대",
+   "region": "충청남도",
+   "status": "접수마감",
+   "posted": "2026-11-02",
+   "apply_start": null,
+   "apply_end": "2026-11-18",
+   "extra": {
+    "upp_type": "임대주택"
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "lh:2015122300020962",
+   "also": [],
+   "stale": true,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "lh",
    "source_id": "2015122300020993",
    "title": "평창장평 통합공공임대주택(고령자복지형) 입주자 모집",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020993&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026",
@@ -6742,7 +6747,7 @@
    ],
    "uid": "lh:2015122300020993",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -6768,7 +6773,7 @@
    ],
    "uid": "lh:2015122300020992",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -6794,7 +6799,7 @@
    ],
    "uid": "lh:2015122300020905",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -6820,7 +6825,7 @@
    ],
    "uid": "lh:0000061193",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -6846,7 +6851,7 @@
    ],
    "uid": "lh:2015122300020972",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -6872,7 +6877,7 @@
    ],
    "uid": "lh:2015122300020965",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -6898,7 +6903,7 @@
    ],
    "uid": "lh:2015122300020963",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -6924,7 +6929,7 @@
    ],
    "uid": "lh:2015122300020985",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -6950,7 +6955,7 @@
    ],
    "uid": "lh:2015122300020981",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -6976,7 +6981,7 @@
    ],
    "uid": "lh:2015122300020978",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -7002,7 +7007,7 @@
    ],
    "uid": "lh:2015122300020977",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -7028,7 +7033,7 @@
    ],
    "uid": "lh:2015122300020976",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -7054,7 +7059,7 @@
    ],
    "uid": "lh:2015122300020944",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -7080,7 +7085,7 @@
    ],
    "uid": "lh:0000061188",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -7106,7 +7111,7 @@
    ],
    "uid": "lh:2015122300020932",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -7132,7 +7137,7 @@
    ],
    "uid": "lh:2015122300020969",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -7158,7 +7163,7 @@
    ],
    "uid": "lh:2015122300020968",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -7184,7 +7189,7 @@
    ],
    "uid": "lh:2015122300020967",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -7210,7 +7215,7 @@
    ],
    "uid": "lh:2015122300020966",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -7236,7 +7241,7 @@
    ],
    "uid": "lh:2015122300020933",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -7262,7 +7267,7 @@
    ],
    "uid": "lh:2015122300020928",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -7288,7 +7293,7 @@
    ],
    "uid": "lh:2015122300020964",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -7314,7 +7319,7 @@
    ],
    "uid": "lh:2015122300020959",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -7340,7 +7345,7 @@
    ],
    "uid": "lh:2015122300020943",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -7367,7 +7372,7 @@
    ],
    "uid": "lh:2015122300020940",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -7393,7 +7398,7 @@
    ],
    "uid": "lh:2015122300020939",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -7419,7 +7424,7 @@
    ],
    "uid": "lh:2015122300020941",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -7445,7 +7450,7 @@
    ],
    "uid": "lh:2015122300020942",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -7471,7 +7476,7 @@
    ],
    "uid": "lh:0000061191",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -7497,7 +7502,7 @@
    ],
    "uid": "lh:2015122300020918",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -7523,7 +7528,7 @@
    ],
    "uid": "lh:2015122300020937",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -7549,7 +7554,7 @@
    ],
    "uid": "lh:2015122300020930",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -7575,7 +7580,7 @@
    ],
    "uid": "lh:2015122300020923",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -7601,7 +7606,7 @@
    ],
    "uid": "lh:2015122300020934",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -7627,7 +7632,7 @@
    ],
    "uid": "lh:0000061187",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -7653,7 +7658,7 @@
    ],
    "uid": "lh:2015122300020897",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -7679,7 +7684,7 @@
    ],
    "uid": "lh:2015122300020929",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -7705,7 +7710,7 @@
    ],
    "uid": "lh:2015122300020925",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -7731,7 +7736,7 @@
    ],
    "uid": "lh:2015122300020917",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -7757,7 +7762,7 @@
    ],
    "uid": "lh:2015122300020916",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -7783,7 +7788,7 @@
    ],
    "uid": "lh:2015122300020903",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -7809,7 +7814,7 @@
    ],
    "uid": "lh:2015122300020927",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -7892,7 +7897,7 @@
    ],
    "uid": "myhome:21374",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -7948,7 +7953,7 @@
    ],
    "uid": "myhome:21333",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -7977,7 +7982,7 @@
    ],
    "uid": "myhome:21332",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -8007,7 +8012,7 @@
    ],
    "uid": "myhome:21328",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -8063,7 +8068,7 @@
    ],
    "uid": "myhome:21204",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -8092,7 +8097,7 @@
    ],
    "uid": "myhome:21161",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -8148,7 +8153,7 @@
    ],
    "uid": "myhome:21083",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -8258,7 +8263,7 @@
    ],
    "uid": "myhome:20935",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -8370,35 +8375,6 @@
    "first_seen": "2026-12-12T01:32+09:00"
   },
   {
-   "source": "myhome",
-   "source_id": "20571",
-   "title": "포항블루밸리 행복주택 선착순 동호지정 상시모집(입주자격 완화, 통합공임 일반계층 추가, 선계약 후검증)",
-   "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=20571&houseSn=1",
-   "agency": "LH",
-   "type": "행복주택",
-   "region": "경상북도 포항시 남구",
-   "status": "일반공고",
-   "posted": "2026-06-19",
-   "apply_start": "2026-07-07",
-   "apply_end": "2026-12-22",
-   "extra": {
-    "address": "경상북도 포항시 남구 동해면 블루동로2길 25 ",
-    "house_type": "아파트",
-    "deposit": 12614000,
-    "rent": 57810
-   },
-   "tier": 4,
-   "cities": [],
-   "youth": true,
-   "tags": [
-    "관심지역 밖"
-   ],
-   "uid": "myhome:20571",
-   "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
    "source": "applyhome",
    "source_id": "2026850035",
    "title": "[공공지원민간임대] 부경경마공원역 대방 디에트르 더리버(AP1BL)",
@@ -8424,6 +8400,35 @@
    "also": [],
    "stale": false,
    "first_seen": "2026-12-12T01:32+09:00"
+  },
+  {
+   "source": "myhome",
+   "source_id": "20571",
+   "title": "포항블루밸리 행복주택 선착순 동호지정 상시모집(입주자격 완화, 통합공임 일반계층 추가, 선계약 후검증)",
+   "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=20571&houseSn=1",
+   "agency": "LH",
+   "type": "행복주택",
+   "region": "경상북도 포항시 남구",
+   "status": "일반공고",
+   "posted": "2026-06-19",
+   "apply_start": "2026-07-07",
+   "apply_end": "2026-12-22",
+   "extra": {
+    "address": "경상북도 포항시 남구 동해면 블루동로2길 25 ",
+    "house_type": "아파트",
+    "deposit": 12614000,
+    "rent": 57810
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": true,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "myhome:20571",
+   "also": [],
+   "stale": true,
+   "first_seen": "2026-12-12T01:23+09:00"
   },
   {
    "source": "applyhome",
@@ -8478,7 +8483,7 @@
    ],
    "uid": "myhome:20460",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -8696,7 +8701,7 @@
    ],
    "uid": "myhome:19834",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -8725,7 +8730,7 @@
    ],
    "uid": "myhome:19833",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -8754,7 +8759,7 @@
    ],
    "uid": "myhome:19832",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -8811,7 +8816,7 @@
    ],
    "uid": "myhome:19696",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -8922,36 +8927,7 @@
    ],
    "uid": "myhome:19631",
    "also": [],
-   "stale": false,
-   "first_seen": "2026-12-12T01:23+09:00"
-  },
-  {
-   "source": "myhome",
-   "source_id": "19585",
-   "title": "전주시(전주평화1,전주평화4) 영구임대주택 예비입주자 모집 공고(공고일:2026.02.10.)",
-   "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=19585&houseSn=3",
-   "agency": "LH",
-   "type": "영구임대",
-   "region": "전북특별자치도 전주시 완산구",
-   "status": "일반공고",
-   "posted": "2026-02-10",
-   "apply_start": "2026-03-03",
-   "apply_end": "2026-12-31",
-   "extra": {
-    "address": "전북특별자치도 전주시 완산구 모악로 4726 ",
-    "house_type": "아파트",
-    "deposit": 2603000,
-    "rent": 51760
-   },
-   "tier": 4,
-   "cities": [],
-   "youth": false,
-   "tags": [
-    "관심지역 밖"
-   ],
-   "uid": "myhome:19585",
-   "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -8983,6 +8959,35 @@
   },
   {
    "source": "myhome",
+   "source_id": "19585",
+   "title": "전주시(전주평화1,전주평화4) 영구임대주택 예비입주자 모집 공고(공고일:2026.02.10.)",
+   "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=19585&houseSn=3",
+   "agency": "LH",
+   "type": "영구임대",
+   "region": "전북특별자치도 전주시 완산구",
+   "status": "일반공고",
+   "posted": "2026-02-10",
+   "apply_start": "2026-03-03",
+   "apply_end": "2026-12-31",
+   "extra": {
+    "address": "전북특별자치도 전주시 완산구 모악로 4726 ",
+    "house_type": "아파트",
+    "deposit": 2603000,
+    "rent": 51760
+   },
+   "tier": 4,
+   "cities": [],
+   "youth": false,
+   "tags": [
+    "관심지역 밖"
+   ],
+   "uid": "myhome:19585",
+   "also": [],
+   "stale": true,
+   "first_seen": "2026-12-12T01:23+09:00"
+  },
+  {
+   "source": "myhome",
    "source_id": "19575",
    "title": "동해유성,태백철암장미 입주자격완화 예비입주자 상시모집(26.02.02 공고)",
    "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=19575&houseSn=2",
@@ -9007,7 +9012,7 @@
    ],
    "uid": "myhome:19575",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -9036,7 +9041,7 @@
    ],
    "uid": "myhome:19574",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -9065,7 +9070,7 @@
    ],
    "uid": "myhome:19573",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -9148,7 +9153,7 @@
    ],
    "uid": "myhome:19677",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -9177,7 +9182,7 @@
    ],
    "uid": "myhome:18977",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   },
   {
@@ -9206,7 +9211,7 @@
    ],
    "uid": "myhome:18976",
    "also": [],
-   "stale": false,
+   "stale": true,
    "first_seen": "2026-12-12T01:23+09:00"
   }
  ]
