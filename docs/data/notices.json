@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T09:01+09:00",
+ "updated_at": "2026-12-20T10:11+09:00",
  "tiers": {
   "1": "즉시",
   "2": "요약",
@@ -16,22 +16,22 @@
  ],
  "health": {
   "LH": {
-   "fail_streak": 1,
+   "fail_streak": 2,
    "last_ok": "2026-12-20T07:15+09:00",
    "last_count": 214,
    "last_error": "SourceError: https://apis.data.go.kr/B552555/lhLeaseNoticeInfo1/lhLeaseNoticeInfo1 연결 실패: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B552555/lhLeaseNoticeInfo1/lhLeaseNoticeInfo1?serviceKey=a8adc4d53cc5a3484ec4bf06d063b3113ed8264a514cdc692602fa784f5ccb89&P",
-   "last_fail": "2026-12-20T08:59+09:00"
+   "last_fail": "2026-12-20T10:10+09:00"
   },
   "마이홈": {
-   "fail_streak": 1,
+   "fail_streak": 2,
    "last_ok": "2026-12-20T07:16+09:00",
    "last_count": 67,
    "last_error": "SourceError: https://apis.data.go.kr/1613000/HWSPR02/rsdtRcritNtcList 연결 실패: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1613000/HWSPR02/rsdtRcritNtcList?serviceKey=a8adc4d53cc5a3484ec4bf06d063b3113ed8264a514cdc692602fa784f5ccb89&pageNo=1&numOfRows=100&_typ",
-   "last_fail": "2026-12-20T09:01+09:00"
+   "last_fail": "2026-12-20T10:11+09:00"
   },
   "GH": {
    "fail_streak": 0,
-   "last_ok": "2026-12-20T09:01+09:00",
+   "last_ok": "2026-12-20T10:11+09:00",
    "last_count": 32,
    "last_error": null,
    "last_fail": "2026-12-18T21:59+09:00"
@@ -40,7 +40,7 @@
    "fail_streak": 0,
    "last_error": null,
    "last_fail": "2026-12-12T01:23+09:00",
-   "last_ok": "2026-12-20T09:01+09:00",
+   "last_ok": "2026-12-20T10:11+09:00",
    "last_count": 52
   }
  },
