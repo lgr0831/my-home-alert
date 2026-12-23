@@ -2,7 +2,7 @@
  "health": {
   "lh": {
    "fail_streak": 0,
-   "last_ok": "2026-12-24T02:56+09:00",
+   "last_ok": "2026-12-24T08:09+09:00",
    "last_count": 204,
    "last_error": null,
    "alerted": false,
@@ -10,7 +10,7 @@
   },
   "myhome": {
    "fail_streak": 0,
-   "last_ok": "2026-12-24T02:56+09:00",
+   "last_ok": "2026-12-24T08:09+09:00",
    "last_count": 60,
    "last_error": null,
    "alerted": false,
@@ -18,7 +18,7 @@
   },
   "gh": {
    "fail_streak": 0,
-   "last_ok": "2026-12-24T02:56+09:00",
+   "last_ok": "2026-12-24T08:09+09:00",
    "last_count": 32,
    "last_error": null,
    "alerted": false,
@@ -28,7 +28,7 @@
    "fail_streak": 0,
    "last_error": null,
    "last_fail": "2026-12-12T01:23+09:00",
-   "last_ok": "2026-12-24T02:57+09:00",
+   "last_ok": "2026-12-24T08:09+09:00",
    "last_count": 52,
    "alerted": false
   }
@@ -458,11 +458,9 @@
   "myhome:21700": "2026-12-23T19:19+09:00",
   "myhome:21698": "2026-12-23T19:19+09:00"
  },
- "pending_digest": [
-  "myhome:21700"
- ],
+ "pending_digest": [],
  "initialized": true,
- "last_run": "2026-12-24T02:57+09:00",
+ "last_run": "2026-12-24T08:09+09:00",
  "reminded": {
   "lh:2015122300021154:start-1": "2026-12-13",
   "lh:2015122300021201:start-1": "2026-12-14",
@@ -483,5 +481,5 @@
   "gh:6f8de6cd0c273bbf:end-1": "2026-12-23",
   "gh:4ccbd50d02a850ff:end-1": "2026-12-23"
  },
- "last_digest": "2026-12-23"
+ "last_digest": "2026-12-24"
 }
