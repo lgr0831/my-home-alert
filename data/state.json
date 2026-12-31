@@ -2,33 +2,33 @@
  "health": {
   "lh": {
    "fail_streak": 0,
-   "last_ok": "2026-12-31T15:40+09:00",
-   "last_count": 208,
+   "last_ok": "2027-01-01T00:23+09:00",
+   "last_count": 212,
    "last_error": null,
    "alerted": false,
    "last_fail": "2026-12-31T02:45+09:00"
   },
   "myhome": {
    "fail_streak": 0,
-   "last_ok": "2026-12-31T15:40+09:00",
-   "last_count": 68,
+   "last_ok": "2027-01-01T00:23+09:00",
+   "last_count": 58,
    "last_error": null,
    "alerted": false,
    "last_fail": "2026-12-31T02:46+09:00"
   },
   "gh": {
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_ok": "2026-12-31T15:40+09:00",
    "last_count": 33,
-   "last_error": null,
+   "last_error": "SourceError: GH 목록에서 공고를 한 건도 읽지 못함 임대주택: https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do 연결 실패: HTTPSConnectionPool(host='apply.gh.or.kr', port=443): Max retries exceeded with url: /sb/sr/sr7150/selectPbancRentHouseList.do?pageIndex=1 (Caused by ConnectTimeoutError(<HTTPSConnection(",
    "alerted": false,
-   "last_fail": "2026-12-31T08:45+09:00"
+   "last_fail": "2027-01-01T00:26+09:00"
   },
   "applyhome": {
    "fail_streak": 0,
    "last_error": null,
    "last_fail": "2026-12-12T01:23+09:00",
-   "last_ok": "2026-12-31T15:40+09:00",
+   "last_ok": "2027-01-01T00:26+09:00",
    "last_count": 52,
    "alerted": false
   }
@@ -523,11 +523,18 @@
   "myhome:21739": "2026-12-31T15:40+09:00",
   "myhome:21733": "2026-12-31T15:40+09:00",
   "myhome:21734": "2026-12-31T15:40+09:00",
-  "myhome:21735": "2026-12-31T15:40+09:00"
+  "myhome:21735": "2026-12-31T15:40+09:00",
+  "lh:2015122300021275": "2027-01-01T00:26+09:00",
+  "lh:2015122300021273": "2027-01-01T00:26+09:00",
+  "myhome:21743": "2027-01-01T00:26+09:00",
+  "lh:2015122300021272": "2027-01-01T00:26+09:00",
+  "myhome:21742": "2027-01-01T00:26+09:00",
+  "lh:2015122300021271": "2027-01-01T00:26+09:00",
+  "myhome:21741": "2027-01-01T00:26+09:00"
  },
  "pending_digest": [],
  "initialized": true,
- "last_run": "2026-12-31T15:40+09:00",
+ "last_run": "2027-01-01T00:26+09:00",
  "reminded": {
   "lh:2015122300021154:start-1": "2026-12-13",
   "lh:2015122300021201:start-1": "2026-12-14",
